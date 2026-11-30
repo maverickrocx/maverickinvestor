@@ -6,11 +6,11 @@ MaverickInvestor/data/candidates.json, which the ranking job reads. The
 expense ratio is 15% of every fund's score, so stale figures do not just
 look wrong — they reorder the recommendations. AUM is shown, not scored.
 
-Why this is manual: amfiindia.com/robots.txt is `Disallow: /`, so the AUM
-and TER tables published there are not ours to crawl. Downloading them by
-hand is fine; automating it against their stated wishes is not. So the
-human fetches the file, and this script does the careful part — validating
-and merging it without silently mangling anything.
+TER is now refreshed monthly and automatically from AMFI by
+update_fund_costs.py, so this is mainly for AUM (which AMFI publishes
+quarterly, with no feed), or to override a TER by hand. The human fetches
+the file, and this script does the careful part — validating and merging it
+without silently mangling anything.
 
 Input: MaverickInvestor/data/fund-costs.csv
 

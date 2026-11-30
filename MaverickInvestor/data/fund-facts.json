@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-28",
+ "asOf": "2026-11-30",
  "ppfRate": 0.071,
  "categories": {
   "largeCap": {
@@ -8,20 +8,20 @@
     "118825": {
      "label": "Mirae Asset Large Cap",
      "metrics": {
-      "cagr3": 0.117,
-      "cagr5": 0.1023,
-      "cagr7": 0.1321,
-      "sortino": 0.8041,
-      "sharpe": 0.5896,
+      "cagr3": 0.1135,
+      "cagr5": 0.1002,
+      "cagr7": 0.1298,
+      "sortino": 0.7976,
+      "sharpe": 0.5849,
       "maxdd": -0.3744,
       "vol": 0.1575,
-      "alpha": 0.0305,
-      "beta": 0.9748,
-      "upcap": 103.9324,
+      "alpha": 0.0306,
+      "beta": 0.9752,
+      "upcap": 103.9855,
       "dncap": 87.755,
-      "ir": 0.8613,
-      "consistency": 0.1056,
-      "ter": 0.54,
+      "ir": 0.8648,
+      "consistency": 0.1058,
+      "ter": 0.75,
       "aum": 38420,
       "beatPPF5": 0.9626,
       "windows5": 107,
@@ -52,13 +52,13 @@
       "sharpe": 0.5357,
       "maxdd": -0.301,
       "vol": 0.1466,
-      "alpha": 0.0222,
-      "beta": 0.8737,
-      "upcap": 96.6024,
+      "alpha": 0.0228,
+      "beta": 0.8769,
+      "upcap": 96.9087,
       "dncap": 83.9881,
-      "ir": 0.2737,
+      "ir": 0.2916,
       "consistency": 0.1215,
-      "ter": 0.52,
+      "ter": 0.89,
       "aum": 35280,
       "beatPPF5": 0.972,
       "windows5": 107,
@@ -71,10 +71,10 @@
      "verdict": {
       "plus": [
        "In the market's bad months it fell about 16% less than the Nifty 50.",
-       "Beat today's PPF rate (7.1%) in 97% of 5-year periods since 2013.",
-       "Cheaper than most funds on our list for its category (0.52% a year)."
+       "Beat today's PPF rate (7.1%) in 97% of 5-year periods since 2013."
       ],
       "watch": [
+       "Costs more than most funds on our list for its category (0.89% a year).",
        "Its worst fall from a peak was 30%. Be ready to sit through drops like that."
       ]
      }
@@ -89,13 +89,13 @@
       "sharpe": 0.5731,
       "maxdd": -0.373,
       "vol": 0.1522,
-      "alpha": 0.0266,
-      "beta": 0.9331,
-      "upcap": 99.24,
+      "alpha": 0.0272,
+      "beta": 0.9366,
+      "upcap": 99.5546,
       "dncap": 83.4451,
-      "ir": 0.6894,
+      "ir": 0.7232,
       "consistency": 0.1433,
-      "ter": 0.85,
+      "ter": 0.99,
       "aum": 63200,
       "beatPPF5": 0.9533,
       "windows5": 107,
@@ -112,7 +112,7 @@
        "Beat today's PPF rate (7.1%) in 95% of 5-year periods since 2013."
       ],
       "watch": [
-       "Costs more than most funds on our list for its category (0.85% a year).",
+       "Costs more than most funds on our list for its category (0.99% a year).",
        "Its worst fall from a peak was 37%. Be ready to sit through drops like that."
       ]
      }
@@ -127,13 +127,13 @@
       "sharpe": 0.5722,
       "maxdd": -0.3996,
       "vol": 0.1657,
-      "alpha": 0.03,
-      "beta": 1.0381,
-      "upcap": 109.5756,
+      "alpha": 0.0306,
+      "beta": 1.0424,
+      "upcap": 109.923,
       "dncap": 95.9566,
-      "ir": 0.6049,
+      "ir": 0.6233,
       "consistency": 0.1451,
-      "ter": 0.66,
+      "ter": 0.81,
       "aum": 34500,
       "beatPPF5": 0.9159,
       "windows5": 107,
@@ -149,7 +149,6 @@
        "Beat today's PPF rate (7.1%) in 92% of 5-year periods since 2013."
       ],
       "watch": [
-       "Costs more than most funds on our list for its category (0.66% a year).",
        "Its worst fall from a peak was 40%. Be ready to sit through drops like that."
       ]
      }
@@ -164,13 +163,13 @@
       "sharpe": 0.4332,
       "maxdd": -0.3703,
       "vol": 0.1717,
-      "alpha": 0.0014,
-      "beta": 0.9808,
-      "upcap": 99.925,
+      "alpha": 0.0027,
+      "beta": 0.987,
+      "upcap": 100.5003,
       "dncap": 99.8074,
-      "ir": 0.0048,
+      "ir": 0.1049,
       "consistency": 0.1251,
-      "ter": 0.21,
+      "ter": 0.26,
       "aum": 1750,
       "beatPPF5": 0.9231,
       "windows5": 26,
@@ -184,7 +183,7 @@
       "plus": [
        "Beat the Nifty 50 in 85% of 5-year periods since 2019.",
        "Beat today's PPF rate (7.1%) in 92% of 5-year periods since 2019.",
-       "Cheaper than most funds on our list for its category (0.21% a year)."
+       "Cheaper than most funds on our list for its category (0.26% a year)."
       ],
       "watch": [
        "Its worst fall from a peak was 37%. Be ready to sit through drops like that."
@@ -199,20 +198,20 @@
     "122639": {
      "label": "Parag Parikh Flexi Cap",
      "metrics": {
-      "cagr3": 0.133,
-      "cagr5": 0.1259,
-      "cagr7": 0.1965,
-      "sortino": 1.3462,
-      "sharpe": 0.9623,
+      "cagr3": 0.1305,
+      "cagr5": 0.1244,
+      "cagr7": 0.1951,
+      "sortino": 1.3394,
+      "sharpe": 0.9576,
       "maxdd": -0.312,
       "vol": 0.1187,
-      "alpha": 0.0169,
-      "beta": 0.5905,
-      "upcap": 65.7855,
+      "alpha": 0.0134,
+      "beta": 0.58,
+      "upcap": 64.3959,
       "dncap": 44.3852,
-      "ir": 0.4119,
-      "consistency": 0.1551,
-      "ter": 0.63,
+      "ir": 0.3681,
+      "consistency": 0.1552,
+      "ter": 0.68,
       "aum": 75300,
       "beatPPF5": 0.9903,
       "windows5": 103,
@@ -225,7 +224,7 @@
      "verdict": {
       "plus": [
        "Beat today's PPF rate (7.1%) in 99% of 5-year periods since 2013.",
-       "Cheaper than most funds on our list for its category (0.63% a year)."
+       "Cheaper than most funds on our list for its category (0.68% a year)."
       ],
       "watch": [
        "Its worst fall from a peak was 31%. Be ready to sit through drops like that."
@@ -235,20 +234,20 @@
     "118955": {
      "label": "HDFC Flexi Cap",
      "metrics": {
-      "cagr3": 0.1793,
-      "cagr5": 0.1881,
-      "cagr7": 0.1927,
-      "sortino": 0.8405,
-      "sharpe": 0.6134,
+      "cagr3": 0.1763,
+      "cagr5": 0.1862,
+      "cagr7": 0.191,
+      "sortino": 0.8355,
+      "sharpe": 0.6098,
       "maxdd": -0.4184,
       "vol": 0.1704,
-      "alpha": 0.0548,
-      "beta": 0.8449,
-      "upcap": 100.3989,
+      "alpha": 0.0506,
+      "beta": 0.8324,
+      "upcap": 98.7478,
       "dncap": 69.3454,
-      "ir": 1.2299,
-      "consistency": 0.1412,
-      "ter": 0.78,
+      "ir": 1.1676,
+      "consistency": 0.1414,
+      "ter": 0.74,
       "aum": 58320,
       "beatPPF5": 0.9065,
       "windows5": 107,
@@ -263,7 +262,6 @@
        "Beat today's PPF rate (7.1%) in 91% of 5-year periods since 2013."
       ],
       "watch": [
-       "Costs more than most funds on our list for its category (0.78% a year).",
        "Its worst fall from a peak was 42%. Be ready to sit through drops like that."
       ]
      }
@@ -284,7 +282,7 @@
       "dncap": 92.752,
       "ir": 0.4161,
       "consistency": 0.1288,
-      "ter": 0.58,
+      "ter": 0.66,
       "aum": 50800,
       "beatPPF5": 0.9813,
       "windows5": 107,
@@ -297,7 +295,7 @@
      "verdict": {
       "plus": [
        "Beat today's PPF rate (7.1%) in 98% of 5-year periods since 2013.",
-       "Cheaper than most funds on our list for its category (0.58% a year)."
+       "Cheaper than most funds on our list for its category (0.66% a year)."
       ],
       "watch": [
        "Its worst fall from a peak was 37%. Be ready to sit through drops like that."
@@ -320,7 +318,7 @@
       "dncap": 90.6534,
       "ir": 0.3364,
       "consistency": 0.1235,
-      "ter": 0.9,
+      "ter": 1.17,
       "aum": 25600,
       "beatPPF5": 0.8972,
       "windows5": 107,
@@ -335,7 +333,7 @@
        "Beat today's PPF rate (7.1%) in 90% of 5-year periods since 2013."
       ],
       "watch": [
-       "Costs more than most funds on our list for its category (0.90% a year).",
+       "Costs more than most funds on our list for its category (1.17% a year).",
        "Its worst fall from a peak was 34%. Be ready to sit through drops like that."
       ]
      }
@@ -343,20 +341,20 @@
     "120564": {
      "label": "Aditya Birla SL Flexi Cap",
      "metrics": {
-      "cagr3": 0.1659,
-      "cagr5": 0.1347,
-      "cagr7": 0.1616,
-      "sortino": 0.8686,
-      "sharpe": 0.6433,
+      "cagr3": 0.1636,
+      "cagr5": 0.1334,
+      "cagr7": 0.1599,
+      "sortino": 0.8647,
+      "sharpe": 0.6404,
       "maxdd": -0.3859,
-      "vol": 0.16,
-      "alpha": 0.0548,
-      "beta": 0.9311,
-      "upcap": 109.6628,
+      "vol": 0.1599,
+      "alpha": 0.0518,
+      "beta": 0.9221,
+      "upcap": 108.4801,
       "dncap": 81.5985,
-      "ir": 2.3374,
+      "ir": 2.0635,
       "consistency": 0.1348,
-      "ter": 0.8,
+      "ter": 0.89,
       "aum": 22100,
       "beatPPF5": 0.972,
       "windows5": 107,
@@ -371,7 +369,7 @@
        "Beat today's PPF rate (7.1%) in 97% of 5-year periods since 2013."
       ],
       "watch": [
-       "Costs more than most funds on our list for its category (0.80% a year).",
+       "Costs more than most funds on our list for its category (0.89% a year).",
        "Its worst fall from a peak was 39%. Be ready to sit through drops like that."
       ]
      }
@@ -392,7 +390,7 @@
       "dncap": 98.7856,
       "ir": 0.4828,
       "consistency": 0.1527,
-      "ter": 0.75,
+      "ter": 0.86,
       "aum": 11800,
       "beatPPF5": 0.9813,
       "windows5": 107,
@@ -407,6 +405,7 @@
        "Beat today's PPF rate (7.1%) in 98% of 5-year periods since 2013."
       ],
       "watch": [
+       "Costs more than most funds on our list for its category (0.86% a year).",
        "Its worst fall from a peak was 36%. Be ready to sit through drops like that."
       ]
      }
@@ -427,7 +426,7 @@
       "dncap": 100.0,
       "ir": null,
       "consistency": 0.0601,
-      "ter": 0.25,
+      "ter": 0.17,
       "aum": 1000,
       "beatPPF5": null,
       "windows5": 0,
@@ -439,7 +438,7 @@
      },
      "verdict": {
       "plus": [
-       "Cheaper than most funds on our list for its category (0.25% a year)."
+       "Cheaper than most funds on our list for its category (0.17% a year)."
       ],
       "watch": [
        "Its worst fall from a peak was 19%. Be ready to sit through drops like that."
@@ -467,7 +466,7 @@
       "dncap": 81.4343,
       "ir": 0.1728,
       "consistency": 0.1792,
-      "ter": 0.82,
+      "ter": 0.73,
       "aum": 72150,
       "beatPPF5": 0.9533,
       "windows5": 107,
@@ -484,7 +483,7 @@
        "Beat today's PPF rate (7.1%) in 95% of 5-year periods since 2013."
       ],
       "watch": [
-       "Costs more than most funds on our list for its category (0.82% a year).",
+       "Costs more than most funds on our list for its category (0.73% a year).",
        "Its worst fall from a peak was 40%. Be ready to sit through drops like that."
       ]
      }
@@ -505,7 +504,7 @@
       "dncap": 76.0445,
       "ir": -0.3405,
       "consistency": 0.1618,
-      "ter": 0.4,
+      "ter": 0.54,
       "aum": 40280,
       "beatPPF5": 0.9907,
       "windows5": 107,
@@ -519,7 +518,7 @@
       "plus": [
        "In the market's bad months it fell about 24% less than the Nifty Midcap 150.",
        "Beat today's PPF rate (7.1%) in 99% of 5-year periods since 2013.",
-       "Cheaper than most funds on our list for its category (0.40% a year)."
+       "Cheaper than most funds on our list for its category (0.54% a year)."
       ],
       "watch": [
        "Trailed the Nifty Midcap 150 in 100% of 5-year periods since 2019.",
@@ -543,7 +542,7 @@
       "dncap": 83.4812,
       "ir": 0.1688,
       "consistency": 0.2435,
-      "ter": 0.65,
+      "ter": 0.9,
       "aum": 20200,
       "beatPPF5": 0.9149,
       "windows5": 94,
@@ -560,7 +559,7 @@
        "Beat today's PPF rate (7.1%) in 91% of 5-year periods since 2014."
       ],
       "watch": [
-       "Costs more than most funds on our list for its category (0.65% a year).",
+       "Costs more than most funds on our list for its category (0.90% a year).",
        "Its worst fall from a peak was 37%. Be ready to sit through drops like that."
       ]
      }
@@ -581,7 +580,7 @@
       "dncap": 88.6911,
       "ir": 0.4373,
       "consistency": 0.1955,
-      "ter": 0.38,
+      "ter": 0.71,
       "aum": 7600,
       "beatPPF5": 1.0,
       "windows5": 61,
@@ -610,20 +609,20 @@
     "125497": {
      "label": "SBI Small Cap",
      "metrics": {
-      "cagr3": 0.107,
-      "cagr5": 0.1302,
-      "cagr7": 0.2019,
-      "sortino": 1.4869,
-      "sharpe": 1.0869,
+      "cagr3": 0.1079,
+      "cagr5": 0.1308,
+      "cagr7": 0.2026,
+      "sortino": 1.4883,
+      "sharpe": 1.088,
       "maxdd": -0.4026,
       "vol": 0.151,
-      "alpha": 0.0204,
-      "beta": 0.7492,
-      "upcap": 79.4139,
+      "alpha": 0.0208,
+      "beta": 0.7497,
+      "upcap": 79.5266,
       "dncap": 64.6855,
-      "ir": -0.2856,
+      "ir": -0.2794,
       "consistency": 0.1583,
-      "ter": 0.67,
+      "ter": 0.81,
       "aum": 28450,
       "beatPPF5": 1.0,
       "windows5": 97,
@@ -640,7 +639,7 @@
       ],
       "watch": [
        "Trailed the Nifty Smallcap 250 in 93% of 5-year periods since 2020.",
-       "Costs more than most funds on our list for its category (0.67% a year)."
+       "Costs more than most funds on our list for its category (0.81% a year)."
       ]
      }
     },
@@ -660,7 +659,7 @@
       "dncap": 68.1828,
       "ir": 0.7709,
       "consistency": 0.2266,
-      "ter": 0.62,
+      "ter": 0.68,
       "aum": 55320,
       "beatPPF5": 0.972,
       "windows5": 107,
@@ -697,7 +696,7 @@
       "dncap": 58.8969,
       "ir": -0.0133,
       "consistency": 0.1662,
-      "ter": 0.53,
+      "ter": 0.69,
       "aum": 22800,
       "beatPPF5": 0.9896,
       "windows5": 96,
@@ -734,7 +733,7 @@
       "dncap": 70.4781,
       "ir": 0.0986,
       "consistency": 0.2041,
-      "ter": 0.68,
+      "ter": 0.79,
       "aum": 31200,
       "beatPPF5": 0.9444,
       "windows5": 90,
@@ -751,7 +750,7 @@
        "Beat today's PPF rate (7.1%) in 94% of 5-year periods since 2014."
       ],
       "watch": [
-       "Costs more than most funds on our list for its category (0.68% a year).",
+       "Costs more than most funds on our list for its category (0.79% a year).",
        "Its worst fall from a peak was 48%. Be ready to sit through drops like that."
       ]
      }
@@ -772,7 +771,7 @@
       "dncap": 78.9587,
       "ir": 0.7191,
       "consistency": 0.2782,
-      "ter": 0.64,
+      "ter": 0.94,
       "aum": 26500,
       "beatPPF5": 0.8037,
       "windows5": 107,
@@ -789,7 +788,7 @@
        "Beat today's PPF rate (7.1%) in 80% of 5-year periods since 2013."
       ],
       "watch": [
-       "Costs more than most funds on our list for its category (0.64% a year).",
+       "Costs more than most funds on our list for its category (0.94% a year).",
        "Its worst fall from a peak was 47%. Be ready to sit through drops like that."
       ]
      }
@@ -810,7 +809,7 @@
       "dncap": 71.892,
       "ir": -0.0292,
       "consistency": 0.1988,
-      "ter": 0.44,
+      "ter": 0.63,
       "aum": 16400,
       "beatPPF5": 0.9533,
       "windows5": 107,
@@ -824,7 +823,7 @@
       "plus": [
        "In the market's bad months it fell about 28% less than the Nifty Smallcap 250.",
        "Beat today's PPF rate (7.1%) in 95% of 5-year periods since 2013.",
-       "Cheaper than most funds on our list for its category (0.44% a year)."
+       "Cheaper than most funds on our list for its category (0.63% a year)."
       ],
       "watch": [
        "Trailed the Nifty Smallcap 250 in 100% of 5-year periods since 2020.",
@@ -853,7 +852,7 @@
       "dncap": null,
       "ir": null,
       "consistency": 0.2121,
-      "ter": 0.34,
+      "ter": 0.12,
       "aum": 1850,
       "beatPPF5": 0.757,
       "windows5": 107,
@@ -865,10 +864,10 @@
      },
      "verdict": {
       "plus": [
-       "Beat today's PPF rate (7.1%) in 76% of 5-year periods since 2013. PPF is tax-free, so the real gap is smaller."
+       "Beat today's PPF rate (7.1%) in 76% of 5-year periods since 2013. PPF is tax-free, so the real gap is smaller.",
+       "Cheaper than most funds on our list for its category (0.12% a year)."
       ],
       "watch": [
-       "Costs more than most funds on our list for its category (0.34% a year).",
        "Its worst fall from a peak was 32%. Be ready to sit through drops like that."
       ]
      }
@@ -876,20 +875,20 @@
     "119788": {
      "label": "SBI Gold FoF",
      "metrics": {
-      "cagr3": 0.2475,
-      "cagr5": 0.1941,
-      "cagr7": 0.1723,
-      "sortino": 0.3693,
-      "sharpe": 0.2585,
+      "cagr3": 0.259,
+      "cagr5": 0.2007,
+      "cagr7": 0.1771,
+      "sortino": 0.3883,
+      "sharpe": 0.2715,
       "maxdd": -0.3155,
-      "vol": 0.1552,
+      "vol": 0.1554,
       "alpha": null,
       "beta": null,
       "upcap": null,
       "dncap": null,
       "ir": null,
-      "consistency": 0.2103,
-      "ter": 0.42,
+      "consistency": 0.2097,
+      "ter": 0.24,
       "aum": 2500,
       "beatPPF5": 0.7664,
       "windows5": 107,
@@ -904,7 +903,7 @@
        "Beat today's PPF rate (7.1%) in 77% of 5-year periods since 2013. PPF is tax-free, so the real gap is smaller."
       ],
       "watch": [
-       "Costs more than most funds on our list for its category (0.42% a year).",
+       "Costs more than most funds on our list for its category (0.24% a year).",
        "Its worst fall from a peak was 32%. Be ready to sit through drops like that."
       ]
      }
@@ -925,7 +924,7 @@
       "dncap": null,
       "ir": null,
       "consistency": 0.2047,
-      "ter": 0.17,
+      "ter": 0.47,
       "aum": 600,
       "beatPPF5": 0.757,
       "windows5": 107,
@@ -937,10 +936,10 @@
      },
      "verdict": {
       "plus": [
-       "Beat today's PPF rate (7.1%) in 76% of 5-year periods since 2013. PPF is tax-free, so the real gap is smaller.",
-       "Cheaper than most funds on our list for its category (0.17% a year)."
+       "Beat today's PPF rate (7.1%) in 76% of 5-year periods since 2013. PPF is tax-free, so the real gap is smaller."
       ],
       "watch": [
+       "Costs more than most funds on our list for its category (0.47% a year).",
        "Its worst fall from a peak was 32%. Be ready to sit through drops like that."
       ]
      }
@@ -961,7 +960,7 @@
       "dncap": null,
       "ir": null,
       "consistency": 0.2077,
-      "ter": 0.16,
+      "ter": 0.15,
       "aum": 2000,
       "beatPPF5": 0.7757,
       "windows5": 107,
@@ -974,7 +973,7 @@
      "verdict": {
       "plus": [
        "Beat today's PPF rate (7.1%) in 78% of 5-year periods since 2013. PPF is tax-free, so the real gap is smaller.",
-       "Cheaper than most funds on our list for its category (0.16% a year)."
+       "Cheaper than most funds on our list for its category (0.15% a year)."
       ],
       "watch": [
        "Its worst fall from a peak was 31%. Be ready to sit through drops like that."
@@ -1002,7 +1001,7 @@
       "dncap": null,
       "ir": null,
       "consistency": 0.02,
-      "ter": 0.35,
+      "ter": 0.39,
       "aum": 18750,
       "beatPPF5": 0.8131,
       "windows5": 107,
@@ -1015,10 +1014,11 @@
      "verdict": {
       "plus": [
        "Beat today's PPF rate (7.1%) in 81% of 5-year periods since 2013. PPF is tax-free, so the real gap is smaller.",
-       "Cheaper than most funds on our list for its category (0.35% a year).",
        "A steady ride: its worst fall from a peak was only 3%."
       ],
-      "watch": []
+      "watch": [
+       "Costs more than most funds on our list for its category (0.39% a year)."
+      ]
      }
     },
     "120692": {
@@ -1037,7 +1037,7 @@
       "dncap": null,
       "ir": null,
       "consistency": 0.018,
-      "ter": 0.38,
+      "ter": 0.37,
       "aum": 28350,
       "beatPPF5": 0.8131,
       "windows5": 107,
@@ -1050,11 +1050,10 @@
      "verdict": {
       "plus": [
        "Beat today's PPF rate (7.1%) in 81% of 5-year periods since 2013. PPF is tax-free, so the real gap is smaller.",
+       "Cheaper than most funds on our list for its category (0.37% a year).",
        "A steady ride: its worst fall from a peak was only 2%."
       ],
-      "watch": [
-       "Costs more than most funds on our list for its category (0.38% a year)."
-      ]
+      "watch": []
      }
     },
     "118987": {
@@ -1073,7 +1072,7 @@
       "dncap": null,
       "ir": null,
       "consistency": 0.0228,
-      "ter": 0.4,
+      "ter": 0.38,
       "aum": 32100,
       "beatPPF5": 0.8037,
       "windows5": 107,
@@ -1089,18 +1088,18 @@
        "A steady ride: its worst fall from a peak was only 4%."
       ],
       "watch": [
-       "Costs more than most funds on our list for its category (0.40% a year)."
+       "Costs more than most funds on our list for its category (0.38% a year)."
       ]
      }
     },
     "119533": {
      "label": "Aditya Birla SL Corporate Bond",
      "metrics": {
-      "cagr3": 0.0687,
-      "cagr5": 0.063,
-      "cagr7": 0.0683,
-      "sortino": 1.5246,
-      "sharpe": 1.0217,
+      "cagr3": 0.0685,
+      "cagr5": 0.0629,
+      "cagr7": 0.0682,
+      "sortino": 1.518,
+      "sharpe": 1.0173,
       "maxdd": -0.0238,
       "vol": 0.014,
       "alpha": null,
@@ -1109,7 +1108,7 @@
       "dncap": null,
       "ir": null,
       "consistency": 0.0211,
-      "ter": 0.4,
+      "ter": 0.34,
       "aum": 23600,
       "beatPPF5": 0.8318,
       "windows5": 107,
@@ -1122,11 +1121,10 @@
      "verdict": {
       "plus": [
        "Beat today's PPF rate (7.1%) in 83% of 5-year periods since 2013. PPF is tax-free, so the real gap is smaller.",
+       "Cheaper than most funds on our list for its category (0.34% a year).",
        "A steady ride: its worst fall from a peak was only 2%."
       ],
-      "watch": [
-       "Costs more than most funds on our list for its category (0.40% a year)."
-      ]
+      "watch": []
      }
     },
     "133791": {
@@ -1181,7 +1179,7 @@
       "dncap": null,
       "ir": null,
       "consistency": 0.0205,
-      "ter": 0.35,
+      "ter": 0.39,
       "aum": 6100,
       "beatPPF5": 0.5849,
       "windows5": 53,
@@ -1193,11 +1191,11 @@
      },
      "verdict": {
       "plus": [
-       "Cheaper than most funds on our list for its category (0.35% a year).",
        "A steady ride: its worst fall from a peak was only 4%."
       ],
       "watch": [
-       "Beat today's PPF rate (7.1%) in 58% of 5-year periods since 2017. PPF is tax-free, so the real gap is smaller."
+       "Beat today's PPF rate (7.1%) in 58% of 5-year periods since 2017. PPF is tax-free, so the real gap is smaller.",
+       "Costs more than most funds on our list for its category (0.39% a year)."
       ]
      }
     }

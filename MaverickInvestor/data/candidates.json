@@ -7,11 +7,11 @@
       "benchmarkName": "Nifty 50",
       "profile": "activeEquity",
       "funds": [
-        { "label": "Mirae Asset Large Cap", "schemeCode": 118825, "ter": 0.54, "aum": 38420, "isIndex": false },
-        { "label": "Axis Large Cap", "schemeCode": 120465, "ter": 0.52, "aum": 35280, "isIndex": false },
-        { "label": "ICICI Pru Bluechip (Large Cap)", "schemeCode": 120586, "ter": 0.85, "aum": 63200, "isIndex": false },
-        { "label": "Nippon India Large Cap", "schemeCode": 118632, "ter": 0.66, "aum": 34500, "isIndex": false },
-        { "label": "Axis Nifty 100 Index", "schemeCode": 147666, "ter": 0.21, "aum": 1750, "isIndex": true }
+        { "label": "Mirae Asset Large Cap", "schemeCode": 118825, "ter": 0.75, "aum": 38420, "isIndex": false, "amfi": {"mfId": 45, "nsdl": "MIRA/O/E/LCF/08/02/0001", "name": "Mirae Asset Large Cap Fund"}, "terAsOf": "2026-11-29" },
+        { "label": "Axis Large Cap", "schemeCode": 120465, "ter": 0.89, "aum": 35280, "isIndex": false, "amfi": {"mfId": 53, "nsdl": "AXIS/O/E/LCF/09/10/0003", "name": "Axis Large Cap Fund"}, "terAsOf": "2026-11-27" },
+        { "label": "ICICI Pru Bluechip (Large Cap)", "schemeCode": 120586, "ter": 0.99, "aum": 63200, "isIndex": false, "amfi": {"mfId": 20, "nsdl": "ICIC/O/E/LCF/98/05/0006", "name": "ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund)"}, "terAsOf": "2026-11-26" },
+        { "label": "Nippon India Large Cap", "schemeCode": 118632, "ter": 0.81, "aum": 34500, "isIndex": false, "amfi": {"mfId": 21, "nsdl": "NIMF/O/E/LCF/06/01/0028", "name": "Nippon India Large Cap Fund"}, "terAsOf": "2026-11-27" },
+        { "label": "Axis Nifty 100 Index", "schemeCode": 147666, "ter": 0.26, "aum": 1750, "isIndex": true, "amfi": {"mfId": 53, "nsdl": "AXIS/O/O/EIN/19/07/0040", "name": "Axis Nifty 100 Index Fund"}, "terAsOf": "2026-11-27" }
       ]
     },
     "flexiCap": {
@@ -19,13 +19,13 @@
       "benchmarkName": "Nifty 500",
       "profile": "activeEquity",
       "funds": [
-        { "label": "Parag Parikh Flexi Cap", "schemeCode": 122639, "ter": 0.63, "aum": 75300, "isIndex": false },
-        { "label": "HDFC Flexi Cap", "schemeCode": 118955, "ter": 0.78, "aum": 58320, "isIndex": false },
-        { "label": "Kotak Flexicap", "schemeCode": 120166, "ter": 0.58, "aum": 50800, "isIndex": false },
-        { "label": "UTI Flexi Cap", "schemeCode": 120662, "ter": 0.90, "aum": 25600, "isIndex": false },
-        { "label": "Aditya Birla SL Flexi Cap", "schemeCode": 120564, "ter": 0.80, "aum": 22100, "isIndex": false },
-        { "label": "DSP Flexi Cap", "schemeCode": 119076, "ter": 0.75, "aum": 11800, "isIndex": false },
-        { "label": "Axis Nifty 500 Index", "schemeCode": 152731, "ter": 0.25, "aum": 1000, "isIndex": true }
+        { "label": "Parag Parikh Flexi Cap", "schemeCode": 122639, "ter": 0.68, "aum": 75300, "isIndex": false, "amfi": {"mfId": 64, "nsdl": "PPFA/O/E/FCF/13/04/0001", "name": "Parag Parikh Flexi Cap Fund"}, "terAsOf": "2026-11-29" },
+        { "label": "HDFC Flexi Cap", "schemeCode": 118955, "ter": 0.74, "aum": 58320, "isIndex": false, "amfi": {"mfId": 9, "nsdl": "HDFC/O/E/FCF/94/12/0002", "name": "HDFC Flexi Cap Fund"}, "terAsOf": "2026-11-26" },
+        { "label": "Kotak Flexicap", "schemeCode": 120166, "ter": 0.66, "aum": 50800, "isIndex": false, "amfi": {"mfId": 17, "nsdl": "KOTM/O/E/FCF/09/06/0026", "name": "Kotak Flexi Cap Fund"}, "terAsOf": "2026-11-23" },
+        { "label": "UTI Flexi Cap", "schemeCode": 120662, "ter": 1.17, "aum": 25600, "isIndex": false, "amfi": {"mfId": 28, "nsdl": "UTIM/O/E/FCF/92/05/0002", "name": "UTI - Flexi Cap Fund."}, "terAsOf": "2026-11-27" },
+        { "label": "Aditya Birla SL Flexi Cap", "schemeCode": 120564, "ter": 0.89, "aum": 22100, "isIndex": false, "amfi": {"mfId": 3, "nsdl": "ABSL/O/E/FCF/98/08/0008", "name": "Aditya Birla Sun Life Flexi Cap Fund"}, "terAsOf": "2026-11-25" },
+        { "label": "DSP Flexi Cap", "schemeCode": 119076, "ter": 0.86, "aum": 11800, "isIndex": false, "amfi": {"mfId": 6, "nsdl": "DSPM/O/E/FCF/97/03/0001", "name": "DSP Flexi Cap Fund"}, "terAsOf": "2026-11-27" },
+        { "label": "Axis Nifty 500 Index", "schemeCode": 152731, "ter": 0.17, "aum": 1000, "isIndex": true, "amfi": {"mfId": 53, "nsdl": "AXIS/O/O/EIN/24/06/0087", "name": "Axis Nifty 500 Index Fund"}, "terAsOf": "2026-11-27" }
       ]
     },
     "midCap": {
@@ -33,10 +33,10 @@
       "benchmarkName": "Nifty Midcap 150",
       "profile": "activeEquity",
       "funds": [
-        { "label": "HDFC Mid-Cap Opportunities", "schemeCode": 118989, "ter": 0.82, "aum": 72150, "isIndex": false },
-        { "label": "Kotak Emerging Equity", "schemeCode": 120505, "ter": 0.40, "aum": 40280, "isIndex": false },
-        { "label": "Motilal Oswal Midcap", "schemeCode": 127042, "ter": 0.65, "aum": 20200, "isIndex": false },
-        { "label": "Edelweiss Mid Cap", "schemeCode": 140228, "ter": 0.38, "aum": 7600, "isIndex": false }
+        { "label": "HDFC Mid-Cap Opportunities", "schemeCode": 118989, "ter": 0.73, "aum": 72150, "isIndex": false, "amfi": {"mfId": 9, "nsdl": "HDFC/O/E/MIF/07/04/0015", "name": "HDFC Mid Cap Fund"}, "terAsOf": "2026-11-26" },
+        { "label": "Kotak Emerging Equity", "schemeCode": 120505, "ter": 0.54, "aum": 40280, "isIndex": false, "amfi": {"mfId": 17, "nsdl": "KOTM/O/E/MIF/06/09/0018", "name": "Kotak Mid Cap Fund"}, "terAsOf": "2026-11-23" },
+        { "label": "Motilal Oswal Midcap", "schemeCode": 127042, "ter": 0.9, "aum": 20200, "isIndex": false, "amfi": {"mfId": 55, "nsdl": "MOTO/O/E/MIF/14/01/0006", "name": "Motilal Oswal Midcap Fund"}, "terAsOf": "2026-11-27" },
+        { "label": "Edelweiss Mid Cap", "schemeCode": 140228, "ter": 0.71, "aum": 7600, "isIndex": false, "amfi": {"mfId": 47, "nsdl": "EDEL/O/E/MIF/07/10/0003", "name": "Edelweiss Mid Cap Fund"}, "terAsOf": "2026-11-29" }
       ]
     },
     "smallCap": {
@@ -44,12 +44,12 @@
       "benchmarkName": "Nifty Smallcap 250",
       "profile": "activeEquity",
       "funds": [
-        { "label": "SBI Small Cap", "schemeCode": 125497, "ter": 0.67, "aum": 28450, "isIndex": false },
-        { "label": "Nippon India Small Cap", "schemeCode": 118778, "ter": 0.62, "aum": 55320, "isIndex": false },
-        { "label": "Axis Small Cap", "schemeCode": 125354, "ter": 0.53, "aum": 22800, "isIndex": false },
-        { "label": "HDFC Small Cap", "schemeCode": 130503, "ter": 0.68, "aum": 31200, "isIndex": false },
-        { "label": "Quant Small Cap", "schemeCode": 120828, "ter": 0.64, "aum": 26500, "isIndex": false },
-        { "label": "Kotak Small Cap", "schemeCode": 120164, "ter": 0.44, "aum": 16400, "isIndex": false }
+        { "label": "SBI Small Cap", "schemeCode": 125497, "ter": 0.81, "aum": 28450, "isIndex": false, "amfi": {"mfId": 22, "nsdl": "SBIM/O/E/SCF/09/08/0033", "name": "SBI SMALL CAP FUND"}, "terAsOf": "2026-11-26" },
+        { "label": "Nippon India Small Cap", "schemeCode": 118778, "ter": 0.68, "aum": 55320, "isIndex": false, "amfi": {"mfId": 21, "nsdl": "NIMF/O/E/SCF/10/07/0044", "name": "Nippon India Small Cap Fund"}, "terAsOf": "2026-11-27" },
+        { "label": "Axis Small Cap", "schemeCode": 125354, "ter": 0.69, "aum": 22800, "isIndex": false, "amfi": {"mfId": 53, "nsdl": "AXIS/O/E/SCF/13/09/0016", "name": "Axis Small Cap Fund"}, "terAsOf": "2026-11-27" },
+        { "label": "HDFC Small Cap", "schemeCode": 130503, "ter": 0.79, "aum": 31200, "isIndex": false, "amfi": {"mfId": 9, "nsdl": "HDFC/O/E/SCF/07/03/0014", "name": "HDFC Small Cap Fund"}, "terAsOf": "2026-11-26" },
+        { "label": "Quant Small Cap", "schemeCode": 120828, "ter": 0.94, "aum": 26500, "isIndex": false, "amfi": {"mfId": 13, "nsdl": "QNTM/O/E/SCF/96/09/0001", "name": "Quant Small Cap Fund"}, "terAsOf": "2026-11-29" },
+        { "label": "Kotak Small Cap", "schemeCode": 120164, "ter": 0.63, "aum": 16400, "isIndex": false, "amfi": {"mfId": 17, "nsdl": "KOTM/O/E/SCF/04/07/0012", "name": "Kotak Small Cap Fund"}, "terAsOf": "2026-11-23" }
       ]
     },
     "gold": {
@@ -57,10 +57,10 @@
       "benchmarkName": null,
       "profile": "tracker",
       "funds": [
-        { "label": "Nippon India Gold Savings FoF", "schemeCode": 118663, "ter": 0.34, "aum": 1850, "isIndex": true },
-        { "label": "SBI Gold FoF", "schemeCode": 119788, "ter": 0.42, "aum": 2500, "isIndex": true },
-        { "label": "Axis Gold FoF", "schemeCode": 120473, "ter": 0.17, "aum": 600, "isIndex": true },
-        { "label": "Kotak Gold FoF", "schemeCode": 119781, "ter": 0.16, "aum": 2000, "isIndex": true }
+        { "label": "Nippon India Gold Savings FoF", "schemeCode": 118663, "ter": 0.12, "aum": 1850, "isIndex": true, "amfi": {"mfId": 21, "nsdl": "NIMF/O/O/FOD/11/01/0045", "name": "Nippon India Gold Savings Fund"}, "terAsOf": "2026-11-27" },
+        { "label": "SBI Gold FoF", "schemeCode": 119788, "ter": 0.24, "aum": 2500, "isIndex": true, "amfi": {"mfId": 22, "nsdl": "SBIM/O/O/FOD/11/08/0036", "name": "SBI GOLD FUND"}, "terAsOf": "2026-11-26" },
+        { "label": "Axis Gold FoF", "schemeCode": 120473, "ter": 0.47, "aum": 600, "isIndex": true, "amfi": {"mfId": 53, "nsdl": "AXIS/O/O/FOD/11/06/0011", "name": "Axis Gold Fund"}, "terAsOf": "2026-11-27" },
+        { "label": "Kotak Gold FoF", "schemeCode": 119781, "ter": 0.15, "aum": 2000, "isIndex": true, "amfi": {"mfId": 17, "nsdl": "KOTM/O/O/FOD/11/02/0029", "name": "Kotak Gold Fund"}, "terAsOf": "2026-11-23" }
       ]
     },
     "debt": {
@@ -68,13 +68,14 @@
       "benchmarkName": null,
       "profile": "debt",
       "funds": [
-        { "label": "HDFC Short Term Debt", "schemeCode": 119016, "ter": 0.35, "aum": 18750, "isIndex": false },
-        { "label": "ICICI Pru Corporate Bond", "schemeCode": 120692, "ter": 0.38, "aum": 28350, "isIndex": false },
-        { "label": "HDFC Corporate Bond", "schemeCode": 118987, "ter": 0.40, "aum": 32100, "isIndex": false },
-        { "label": "Aditya Birla SL Corporate Bond", "schemeCode": 119533, "ter": 0.40, "aum": 23600, "isIndex": false },
-        { "label": "Kotak Corporate Bond", "schemeCode": 133791, "ter": 0.36, "aum": 14200, "isIndex": false },
-        { "label": "Axis Corporate Bond", "schemeCode": 141588, "ter": 0.35, "aum": 6100, "isIndex": false }
+        { "label": "HDFC Short Term Debt", "schemeCode": 119016, "ter": 0.39, "aum": 18750, "isIndex": false, "amfi": {"mfId": 9, "nsdl": "HDFC/O/D/SDF/18/03/0039", "name": "HDFC Short Term Fund"}, "terAsOf": "2026-11-26" },
+        { "label": "ICICI Pru Corporate Bond", "schemeCode": 120692, "ter": 0.37, "aum": 28350, "isIndex": false, "amfi": {"mfId": 20, "nsdl": "ICIC/O/D/CBF/09/06/0034", "name": "ICICI Prudential Corporate Bond Fund"}, "terAsOf": "2026-11-26" },
+        { "label": "HDFC Corporate Bond", "schemeCode": 118987, "ter": 0.38, "aum": 32100, "isIndex": false, "amfi": {"mfId": 9, "nsdl": "HDFC/O/D/CBF/18/03/0040", "name": "HDFC Corporate Bond Fund"}, "terAsOf": "2026-11-26" },
+        { "label": "Aditya Birla SL Corporate Bond", "schemeCode": 119533, "ter": 0.34, "aum": 23600, "isIndex": false, "amfi": {"mfId": 3, "nsdl": "ABSL/O/D/CBF/97/03/0005", "name": "Aditya Birla Sun Life Corporate Bond Fund"}, "terAsOf": "2026-11-25" },
+        { "label": "Kotak Corporate Bond", "schemeCode": 133791, "ter": 0.36, "aum": 14200, "isIndex": false, "amfi": {"mfId": 17, "nsdl": "KOTM/O/D/CBF/07/09/0021", "name": "Kotak Corporate Bond Fund"}, "terAsOf": "2026-11-23" },
+        { "label": "Axis Corporate Bond", "schemeCode": 141588, "ter": 0.39, "aum": 6100, "isIndex": false, "amfi": {"mfId": 53, "nsdl": "AXIS/O/D/CBF/17/05/0023", "name": "AXIS Corporate Bond Fund"}, "terAsOf": "2026-11-27" }
       ]
     }
-  }
+  },
+  "terUpdatedOn": "2026-11-30"
 }

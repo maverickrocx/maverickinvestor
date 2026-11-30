@@ -20,6 +20,7 @@ task's prompt is the source of truth for the cadence.
 
 | Script | When the task runs it | Does |
 |---|---|---|
+| `tools/update_fund_costs.py` | first run of each month (`terUpdatedOn` in an earlier month), before rank_funds | AMFI TER page's Excel export, one fund house (`amfi.mfId`) at a time → each fund's Direct Plan TER in `data/candidates.json`, matched on `amfi.nsdl`; holds back any change over 0.30 pts (exit 2) for a person; owner approved reading this AMFI endpoint (Nov 2026) |
 | `tools/rank_funds.py` | every run | mfapi.in → `data/period-picks.json` (the site's one ranking: 1/3/5-yr, each fund scored vs category peers on SIP XIRR 30, return vs yardstick 25, Sharpe 20, TER 15, Beta 10) and `data/fund-facts.json` (per-fund long-run metrics, rolling 5-yr "beat PPF / benchmark" shares and plain-English `verdict`; not a ranking); writes nothing if any fund's NAVs are missing |
 | `tools/build_nav_data.py` | every run | AMFI `NAVAll.txt` + mfapi.in → `data/navs.json` (home tracker), `data/nav-history/<code>.json` (MF Advisor backtest, duplicate check), `data/fund-list.json` and `data/crash-replay.json` (Tools page fund checks, via `assets/js/fund-checks.js`) |
 | `tools/monthly_insights.py` | every run (no-op after the month's first) | snapshots `period-picks.json` to `data/period-history/YYYY-MM.json`, writes `data/monthly-review.json` (how the 3-year picks moved, and which of the five measures moved them) |
@@ -47,9 +48,11 @@ historical.
 `deploy.yml` publishes `MaverickInvestor/` on every push to `main`.
 
 Manual data: `data/rates.json` (small-savings/EPF/repo rates, review by
-`nextReviewDue`) and TER/AUM in `data/candidates.json` (import with
-`tools/import_fund_costs.py`). AMFI's robots.txt allowed automated reads as of
-Oct 2026 (it used to forbid them); `build_nav_data.py` reads only `NAVAll.txt`.
+`nextReviewDue`) and AUM in `data/candidates.json` (import with
+`tools/import_fund_costs.py`; TER is automated, above). AMFI's robots.txt allowed
+automated reads as of Oct 2026 (it used to forbid them). We read only two things
+from AMFI: `NAVAll.txt` (daily, build_nav_data.py) and the TER Excel export
+(monthly, update_fund_costs.py, 13 small requests 3 s apart). Keep it that light.
 Design rationale: `MaverickInvestor/docs/superpowers/specs/`.
 
 ## Guardrails

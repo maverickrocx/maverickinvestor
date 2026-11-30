@@ -9,9 +9,9 @@ be faked:
     bi-monthly MPC. AMFI and the ministries publish no machine-readable
     feed, and amfiindia.com/robots.txt is a blanket Disallow, so these are
     a manually verified snapshot by design.
-  - data/candidates.json — per-fund TER and AUM. The expense ratio is 15% of
-    every fund's score in the site's ranking; AUM is shown in the MF Advisor.
-    Same problem, same answer: the user supplies a file (see
+  - data/candidates.json — per-fund AUM, shown in the MF Advisor. (TER is
+    refreshed monthly from AMFI by update_fund_costs.py; this checks that the
+    refresh is not overdue.) AUM: the user supplies a file (see
     import_fund_costs.py).
   - scheme codes across three files, which drift as AMCs rename, merge and
     retire schemes.
@@ -42,9 +42,10 @@ CANDIDATES = os.path.join(SITE, "data", "candidates.json")
 
 ISSUE_TITLE = "Monthly data review: manual figures need re-verifying"
 ISSUE_LABEL = "data-review"
-# TER and AUM move slowly enough that a quarter is a fair review cycle, but
-# the ranking leans on TER, so we start nudging at 90 days.
+# AUM moves slowly enough that a quarter is a fair review cycle. TER is
+# automated monthly; flag it only if that refresh has stopped working.
 CANDIDATES_MAX_AGE_DAYS = 90
+TER_MAX_AGE_DAYS = 45
 
 
 def check_rates(today):
@@ -65,21 +66,27 @@ def check_rates(today):
 
 def check_candidates(today):
     cand = json.load(open(CANDIDATES, encoding="utf-8"))
+    n = sum(len(c["funds"]) for c in cand["categories"].values())
+    items = []
+    ter_on = cand.get("terUpdatedOn")
+    ter_age = (today - datetime.date.fromisoformat(ter_on)).days if ter_on else None
+    if ter_age is None or ter_age >= TER_MAX_AGE_DAYS:
+        items.append(
+            f"**Fund expense ratios (TER)** — the automatic monthly refresh from AMFI "
+            f"last ran {ter_on or 'never'}"
+            + (f" ({ter_age} days ago)" if ter_age is not None else "") + ". "
+            f"Run `python tools/update_fund_costs.py --dry-run` to see why; it reads "
+            f"AMFI's TER page (amfiindia.com/ter-of-mf-schemes) one fund house at a time.")
     reviewed = datetime.date.fromisoformat(cand["reviewedOn"])
     age = (today - reviewed).days
-    if age < CANDIDATES_MAX_AGE_DAYS:
-        return None
-    n = sum(len(c["funds"]) for c in cand["categories"].values())
-    return (
-        f"**Fund TER and AUM** — last reviewed {reviewed:%d %b %Y} ({age} days ago), "
-        f"covering {n} funds. The expense ratio is 15% of every fund's score, so "
-        f"staleness skews the picks themselves.\n"
-        f"  - AMFI publishes both as downloads under Research & Information "
-        f"(Average AUM, and TER of Mutual Fund Schemes). Their robots.txt forbids "
-        f"crawling, so this stays a manual download rather than an automated pull.\n"
-        f"  - Drop the figures into `MaverickInvestor/data/fund-costs.csv` and run "
-        f"`python tools/import_fund_costs.py`."
-    )
+    if age >= CANDIDATES_MAX_AGE_DAYS:
+        items.append(
+            f"**Fund size (AUM)** — last reviewed {reviewed:%d %b %Y} ({age} days ago), "
+            f"covering {n} funds. Shown in the MF Advisor, not scored.\n"
+            f"  - AMFI publishes average AUM quarterly under Research & Information.\n"
+            f"  - Put the figures in `MaverickInvestor/data/fund-costs.csv` and run "
+            f"`python tools/import_fund_costs.py`.")
+    return "\n\n".join(items) or None
 
 
 def check_scheme_codes():
