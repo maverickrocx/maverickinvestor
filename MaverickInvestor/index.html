@@ -619,6 +619,7 @@
   ═══════════════════════════════════════════════════════════ */
   let funds         = FUND_CONFIG.map(f => ({ ...f, nav:'—', d1:'—', y1:'—', y3:'—', up:true, live:false }));
   let currentFilter = 'all';
+  let navAsOf       = null;   // latest NAV date across the tracker (data/navs.json asOf)
   let tickerItems   = [];
 
   /* ═══════════════════════════════════════════════════════════
@@ -714,14 +715,18 @@
       });
     }
 
+    const asOf = navRes.status === 'fulfilled' ? navRes.value.asOf : null;
+    navAsOf = asOf;
     renderFundTable();
     updateTickerWithFunds();
 
     const live = funds.filter(f => f.live).length;
-    const asOf = navRes.status === 'fulfilled' ? navRes.value.asOf : null;
+    const behind = funds.filter(f => f.live && asOf && f.asOf < asOf).length;
     document.getElementById('navStatusText').textContent =
       live > 0
-        ? `NAVs as of ${fmtDate(asOf)} · ${live}/${FUND_CONFIG.length} funds · Source: AMFI's official daily NAV · Updated every morning`
+        ? `NAVs as of ${fmtDate(asOf)} · ${live}/${FUND_CONFIG.length} funds` +
+          (behind ? ` · ${behind} show an earlier date, as their fund houses publish later` : '') +
+          ` · Source: AMFI's official daily NAV · Updated every morning`
         : 'NAV data unavailable — please try again shortly';
 
     if (periodRes.status === 'fulfilled') renderReview(periodRes.value,
@@ -925,9 +930,12 @@
         const navStr = (f.nav && f.nav !== '—') ? '₹' + parseFloat(f.nav).toFixed(2) : '—';
         const d1Class = f.up ? 'positive' : 'negative';
         const liveTag = f.live ? '<span class="live-dot" style="vertical-align:middle;margin-left:3px;"></span>' : '';
+        // A fund house that publishes after our morning run shows its own, older NAV date
+        const behind = f.live && navAsOf && f.asOf && f.asOf < navAsOf
+          ? `<span class="fcb-asof" title="Latest NAV this fund house has published">NAV of ${fmtDate(f.asOf, { day: 'numeric', month: 'short' })}</span>` : '';
         return `
           <div class="fcb-row">
-            <div class="fcb-fund-name" title="${f.name}">${f.name}${liveTag}</div>
+            <div class="fcb-fund-name" title="${f.name}">${f.name}${liveTag}${behind}</div>
             <div class="fcb-nav">${navStr}</div>
             <div class="fcb-d1 ${d1Class}">${f.d1}</div>
             <div class="fcb-1y ${(f.y1||'').startsWith('+') ? 'positive' : ''}">${f.y1}</div>

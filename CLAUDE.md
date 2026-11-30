@@ -13,7 +13,7 @@ calculators, learning pages. Plain static HTML/CSS/JS, no build step.
 ## Data pipeline (one Claude scheduled task)
 
 All site data is refreshed by a single Claude cloud scheduled task,
-"Maverick Investor - Data Refresh" (Tue–Sat ~07:00 IST, push + email
+"Maverick Investor - Data Refresh" (Tue–Sat 10:47 IST, push + email
 summary to the owner). It runs the scripts below, commits straight to `main`,
 and the push fires `deploy.yml`. There are no scheduled GitHub Actions; the
 task's prompt is the source of truth for the cadence.
