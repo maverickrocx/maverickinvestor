@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "weights": {
   "xirr": 0.3,
   "vsBench": 0.25,
@@ -134,19 +134,19 @@
        "rank": 1,
        "label": "HDFC Flexi Cap",
        "schemeCode": 118955,
-       "score": 76.7,
-       "xirr": 0.1916,
-       "cagr": 0.0679,
-       "vsBench": 0.0483,
-       "sharpe": 0.0866,
-       "beta": 0.9313,
+       "score": 81.7,
+       "xirr": 0.195,
+       "cagr": 0.0699,
+       "vsBench": 0.0503,
+       "sharpe": 0.0998,
+       "beta": 0.9316,
        "ter": 0.74,
        "maxdd": -0.1332,
        "beatMonths": 0.75,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1321,
+        "value": 1324,
         "cost": 4.9,
         "yardValue": 1271
        }
@@ -176,7 +176,7 @@
        "rank": 3,
        "label": "UTI Flexi Cap",
        "schemeCode": 120662,
-       "score": 57.5,
+       "score": 52.5,
        "xirr": 0.1949,
        "cagr": 0.0451,
        "vsBench": 0.0255,
@@ -380,18 +380,18 @@
        "label": "Axis Small Cap",
        "schemeCode": 125354,
        "score": 90.0,
-       "xirr": 0.1997,
-       "cagr": 0.1231,
-       "vsBench": 0.0374,
-       "sharpe": 0.4167,
-       "beta": 0.8133,
+       "xirr": 0.204,
+       "cagr": 0.1256,
+       "vsBench": 0.0399,
+       "sharpe": 0.4302,
+       "beta": 0.814,
        "ter": 0.69,
        "maxdd": -0.1266,
        "beatMonths": 0.75,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1326,
+        "value": 1330,
         "cost": 4.8,
         "yardValue": 1293
        }
@@ -855,20 +855,20 @@
        "label": "HDFC Flexi Cap",
        "schemeCode": 118955,
        "score": 86.0,
-       "xirr": 0.1183,
-       "cagr": 0.1592,
-       "vsBench": 0.0336,
-       "sharpe": 0.7653,
-       "beta": 0.962,
+       "xirr": 0.1195,
+       "cagr": 0.1598,
+       "vsBench": 0.0341,
+       "sharpe": 0.7698,
+       "beta": 0.9621,
        "ter": 0.74,
        "maxdd": -0.1332,
        "beatMonths": 0.6111,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4298,
+        "value": 4307,
         "cost": 45.8,
-        "yardValue": 4137
+        "yardValue": 4139
        }
       },
       {
@@ -878,9 +878,9 @@
        "score": 73.0,
        "xirr": 0.1218,
        "cagr": 0.1501,
-       "vsBench": 0.0245,
+       "vsBench": 0.0244,
        "sharpe": 0.6472,
-       "beta": 1.0483,
+       "beta": 1.0482,
        "ter": 0.89,
        "maxdd": -0.1702,
        "beatMonths": 0.5278,
@@ -889,7 +889,7 @@
         "invested": 3600,
         "value": 4321,
         "cost": 55.1,
-        "yardValue": 4137
+        "yardValue": 4139
        }
       },
       {
@@ -899,7 +899,7 @@
        "score": 55.0,
        "xirr": 0.0773,
        "cagr": 0.124,
-       "vsBench": -0.0016,
+       "vsBench": -0.0017,
        "sharpe": 0.5992,
        "beta": 0.7153,
        "ter": 0.68,
@@ -910,7 +910,7 @@
         "invested": 3600,
         "value": 4047,
         "cost": 41.1,
-        "yardValue": 4137
+        "yardValue": 4139
        }
       },
       {
@@ -920,7 +920,7 @@
        "score": 47.0,
        "xirr": 0.0776,
        "cagr": 0.1204,
-       "vsBench": -0.0052,
+       "vsBench": -0.0053,
        "sharpe": 0.4234,
        "beta": 1.0923,
        "ter": 0.66,
@@ -931,7 +931,7 @@
         "invested": 3600,
         "value": 4049,
         "cost": 39.6,
-        "yardValue": 4137
+        "yardValue": 4139
        }
       },
       {
@@ -941,9 +941,9 @@
        "score": 33.0,
        "xirr": 0.0795,
        "cagr": 0.1109,
-       "vsBench": -0.0148,
+       "vsBench": -0.0149,
        "sharpe": 0.3682,
-       "beta": 1.1444,
+       "beta": 1.1443,
        "ter": 0.86,
        "maxdd": -0.176,
        "beatMonths": 0.3889,
@@ -952,7 +952,7 @@
         "invested": 3600,
         "value": 4061,
         "cost": 51.1,
-        "yardValue": 4137
+        "yardValue": 4139
        }
       },
       {
@@ -962,7 +962,7 @@
        "score": 6.0,
        "xirr": 0.0771,
        "cagr": 0.0891,
-       "vsBench": -0.0365,
+       "vsBench": -0.0366,
        "sharpe": 0.2358,
        "beta": 1.0377,
        "ter": 1.17,
@@ -973,7 +973,7 @@
         "invested": 3600,
         "value": 4046,
         "cost": 68.6,
-        "yardValue": 4137
+        "yardValue": 4139
        }
       }
      ]
@@ -1079,18 +1079,18 @@
        "label": "Axis Small Cap",
        "schemeCode": 125354,
        "score": 92.0,
-       "xirr": 0.1109,
-       "cagr": 0.1305,
-       "vsBench": 0.0308,
-       "sharpe": 0.4688,
-       "beta": 0.7569,
+       "xirr": 0.1124,
+       "cagr": 0.1313,
+       "vsBench": 0.0316,
+       "sharpe": 0.4734,
+       "beta": 0.7571,
        "ter": 0.69,
        "maxdd": -0.1943,
        "beatMonths": 0.6111,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4252,
+        "value": 4263,
         "cost": 42.1,
         "yardValue": 3957
        }
@@ -1554,20 +1554,20 @@
        "label": "HDFC Flexi Cap",
        "schemeCode": 118955,
        "score": 92.0,
-       "xirr": 0.1704,
-       "cagr": 0.1858,
-       "vsBench": 0.0623,
-       "sharpe": 0.9213,
-       "beta": 0.966,
+       "xirr": 0.1711,
+       "cagr": 0.1861,
+       "vsBench": 0.0626,
+       "sharpe": 0.9239,
+       "beta": 0.9661,
        "ter": 0.74,
        "maxdd": -0.1332,
        "beatMonths": 0.6167,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 9188,
+        "value": 9207,
         "cost": 159.9,
-        "yardValue": 8353
+        "yardValue": 8357
        }
       },
       {
@@ -1577,7 +1577,7 @@
        "score": 71.0,
        "xirr": 0.132,
        "cagr": 0.1255,
-       "vsBench": 0.0021,
+       "vsBench": 0.002,
        "sharpe": 0.5489,
        "beta": 0.7893,
        "ter": 0.68,
@@ -1588,7 +1588,7 @@
         "invested": 6000,
         "value": 8358,
         "cost": 139.3,
-        "yardValue": 8353
+        "yardValue": 8357
        }
       },
       {
@@ -1609,7 +1609,7 @@
         "invested": 6000,
         "value": 8735,
         "cost": 179.1,
-        "yardValue": 8353
+        "yardValue": 8357
        }
       },
       {
@@ -1619,7 +1619,7 @@
        "score": 41.0,
        "xirr": 0.1208,
        "cagr": 0.1253,
-       "vsBench": 0.0018,
+       "vsBench": 0.0017,
        "sharpe": 0.4559,
        "beta": 1.0676,
        "ter": 0.66,
@@ -1630,7 +1630,7 @@
         "invested": 6000,
         "value": 8132,
         "cost": 130.6,
-        "yardValue": 8353
+        "yardValue": 8357
        }
       },
       {
@@ -1651,7 +1651,7 @@
         "invested": 6000,
         "value": 8188,
         "cost": 170.3,
-        "yardValue": 8353
+        "yardValue": 8357
        }
       },
       {
@@ -1661,7 +1661,7 @@
        "score": 6.0,
        "xirr": 0.0894,
        "cagr": 0.0581,
-       "vsBench": -0.0654,
+       "vsBench": -0.0655,
        "sharpe": 0.0145,
        "beta": 1.0336,
        "ter": 1.17,
@@ -1672,7 +1672,7 @@
         "invested": 6000,
         "value": 7519,
         "cost": 207.9,
-        "yardValue": 8353
+        "yardValue": 8357
        }
       }
      ]
@@ -1820,18 +1820,18 @@
        "label": "Axis Small Cap",
        "schemeCode": 125354,
        "score": 64.0,
-       "xirr": 0.154,
-       "cagr": 0.1548,
-       "vsBench": 0.0195,
-       "sharpe": 0.6468,
-       "beta": 0.7204,
+       "xirr": 0.1548,
+       "cagr": 0.1553,
+       "vsBench": 0.0199,
+       "sharpe": 0.6497,
+       "beta": 0.7205,
        "ter": 0.69,
        "maxdd": -0.1943,
        "beatMonths": 0.55,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 8824,
+        "value": 8846,
         "cost": 143.2,
         "yardValue": 8406
        }
