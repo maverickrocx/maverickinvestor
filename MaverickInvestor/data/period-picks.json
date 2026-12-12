@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11",
+ "asOf": "2026-12-12",
  "weights": {
   "xirr": 0.3,
   "vsBench": 0.25,
@@ -237,30 +237,9 @@
       },
       {
        "rank": 6,
-       "label": "Parag Parikh Flexi Cap",
-       "schemeCode": 122639,
-       "score": 25.0,
-       "xirr": 0.1202,
-       "cagr": 0.0277,
-       "vsBench": -0.0079,
-       "sharpe": -0.3198,
-       "beta": 0.6224,
-       "ter": 0.68,
-       "maxdd": -0.1058,
-       "beatMonths": 0.5,
-       "months": 12,
-       "sip": {
-        "invested": 1200,
-        "value": 1279,
-        "cost": 4.4,
-        "yardValue": 1276
-       }
-      },
-      {
-       "rank": 7,
        "label": "Axis Nifty 500 Index",
        "schemeCode": 152731,
-       "score": 24.2,
+       "score": 29.2,
        "xirr": 0.1137,
        "cagr": 0.0357,
        "vsBench": 0.0,
@@ -274,6 +253,27 @@
         "invested": 1200,
         "value": 1276,
         "cost": 1.1,
+        "yardValue": 1276
+       }
+      },
+      {
+       "rank": 7,
+       "label": "Parag Parikh Flexi Cap",
+       "schemeCode": 122639,
+       "score": 20.0,
+       "xirr": 0.108,
+       "cagr": 0.0215,
+       "vsBench": -0.0141,
+       "sharpe": -0.3822,
+       "beta": 0.6221,
+       "ter": 0.68,
+       "maxdd": -0.1058,
+       "beatMonths": 0.4167,
+       "months": 12,
+       "sip": {
+        "invested": 1200,
+        "value": 1272,
+        "cost": 4.4,
         "yardValue": 1276
        }
       }
@@ -857,9 +857,9 @@
        "score": 92.0,
        "xirr": 0.123,
        "cagr": 0.156,
-       "vsBench": 0.0333,
+       "vsBench": 0.0337,
        "sharpe": 0.7422,
-       "beta": 0.963,
+       "beta": 0.9631,
        "ter": 0.74,
        "maxdd": -0.1332,
        "beatMonths": 0.6111,
@@ -868,7 +868,7 @@
         "invested": 3600,
         "value": 4338,
         "cost": 45.7,
-        "yardValue": 4160
+        "yardValue": 4156
        }
       },
       {
@@ -878,9 +878,9 @@
        "score": 67.0,
        "xirr": 0.1214,
        "cagr": 0.1464,
-       "vsBench": 0.0236,
+       "vsBench": 0.024,
        "sharpe": 0.6222,
-       "beta": 1.0464,
+       "beta": 1.0466,
        "ter": 0.89,
        "maxdd": -0.1702,
        "beatMonths": 0.5278,
@@ -889,7 +889,7 @@
         "invested": 3600,
         "value": 4328,
         "cost": 55.0,
-        "yardValue": 4160
+        "yardValue": 4156
        }
       },
       {
@@ -897,20 +897,20 @@
        "label": "Parag Parikh Flexi Cap",
        "schemeCode": 122639,
        "score": 49.0,
-       "xirr": 0.0804,
-       "cagr": 0.1221,
-       "vsBench": -0.0007,
-       "sharpe": 0.5817,
-       "beta": 0.718,
+       "xirr": 0.0763,
+       "cagr": 0.1197,
+       "vsBench": -0.0026,
+       "sharpe": 0.5597,
+       "beta": 0.7177,
        "ter": 0.68,
        "maxdd": -0.1098,
-       "beatMonths": 0.4722,
+       "beatMonths": 0.4444,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4071,
+        "value": 4047,
         "cost": 41.1,
-        "yardValue": 4160
+        "yardValue": 4156
        }
       },
       {
@@ -920,7 +920,7 @@
        "score": 41.0,
        "xirr": 0.0805,
        "cagr": 0.1166,
-       "vsBench": -0.0062,
+       "vsBench": -0.0058,
        "sharpe": 0.3994,
        "beta": 1.0918,
        "ter": 0.66,
@@ -931,7 +931,7 @@
         "invested": 3600,
         "value": 4073,
         "cost": 39.6,
-        "yardValue": 4160
+        "yardValue": 4156
        }
       },
       {
@@ -941,9 +941,9 @@
        "score": 27.0,
        "xirr": 0.0807,
        "cagr": 0.1075,
-       "vsBench": -0.0153,
+       "vsBench": -0.0149,
        "sharpe": 0.3465,
-       "beta": 1.1427,
+       "beta": 1.1429,
        "ter": 0.86,
        "maxdd": -0.176,
        "beatMonths": 0.3889,
@@ -952,7 +952,7 @@
         "invested": 3600,
         "value": 4074,
         "cost": 51.1,
-        "yardValue": 4160
+        "yardValue": 4156
        }
       },
       {
@@ -962,9 +962,9 @@
        "score": 24.0,
        "xirr": 0.0807,
        "cagr": 0.0879,
-       "vsBench": -0.0348,
+       "vsBench": -0.0344,
        "sharpe": 0.2272,
-       "beta": 1.0381,
+       "beta": 1.038,
        "ter": 1.17,
        "maxdd": -0.2008,
        "beatMonths": 0.4167,
@@ -973,7 +973,7 @@
         "invested": 3600,
         "value": 4074,
         "cost": 68.5,
-        "yardValue": 4160
+        "yardValue": 4156
        }
       }
      ]
@@ -1556,9 +1556,9 @@
        "score": 92.0,
        "xirr": 0.1729,
        "cagr": 0.1823,
-       "vsBench": 0.0618,
+       "vsBench": 0.0621,
        "sharpe": 0.9001,
-       "beta": 0.9652,
+       "beta": 0.9653,
        "ter": 0.74,
        "maxdd": -0.1332,
        "beatMonths": 0.6167,
@@ -1567,7 +1567,7 @@
         "invested": 6000,
         "value": 9274,
         "cost": 159.8,
-        "yardValue": 8400
+        "yardValue": 8391
        }
       },
       {
@@ -1577,9 +1577,9 @@
        "score": 67.0,
        "xirr": 0.1494,
        "cagr": 0.1301,
-       "vsBench": 0.0097,
+       "vsBench": 0.0099,
        "sharpe": 0.5091,
-       "beta": 1.0418,
+       "beta": 1.0419,
        "ter": 0.89,
        "maxdd": -0.1946,
        "beatMonths": 0.4667,
@@ -1588,7 +1588,7 @@
         "invested": 6000,
         "value": 8750,
         "cost": 179.0,
-        "yardValue": 8400
+        "yardValue": 8391
        }
       },
       {
@@ -1596,20 +1596,20 @@
        "label": "Parag Parikh Flexi Cap",
        "schemeCode": 122639,
        "score": 62.0,
-       "xirr": 0.1334,
-       "cagr": 0.12,
-       "vsBench": -0.0004,
-       "sharpe": 0.5078,
-       "beta": 0.7861,
+       "xirr": 0.1309,
+       "cagr": 0.1186,
+       "vsBench": -0.0016,
+       "sharpe": 0.4962,
+       "beta": 0.786,
        "ter": 0.68,
        "maxdd": -0.1757,
-       "beatMonths": 0.4667,
+       "beatMonths": 0.45,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 8407,
+        "value": 8357,
         "cost": 139.1,
-        "yardValue": 8400
+        "yardValue": 8391
        }
       },
       {
@@ -1619,7 +1619,7 @@
        "score": 46.0,
        "xirr": 0.1223,
        "cagr": 0.1216,
-       "vsBench": 0.0011,
+       "vsBench": 0.0014,
        "sharpe": 0.4337,
        "beta": 1.0671,
        "ter": 0.66,
@@ -1630,7 +1630,7 @@
         "invested": 6000,
         "value": 8179,
         "cost": 130.5,
-        "yardValue": 8400
+        "yardValue": 8391
        }
       },
       {
@@ -1640,9 +1640,9 @@
        "score": 27.0,
        "xirr": 0.1241,
        "cagr": 0.1109,
-       "vsBench": -0.0095,
+       "vsBench": -0.0093,
        "sharpe": 0.3714,
-       "beta": 1.1039,
+       "beta": 1.104,
        "ter": 0.86,
        "maxdd": -0.2158,
        "beatMonths": 0.3667,
@@ -1651,7 +1651,7 @@
         "invested": 6000,
         "value": 8216,
         "cost": 170.2,
-        "yardValue": 8400
+        "yardValue": 8391
        }
       },
       {
@@ -1661,7 +1661,7 @@
        "score": 6.0,
        "xirr": 0.0915,
        "cagr": 0.0578,
-       "vsBench": -0.0627,
+       "vsBench": -0.0624,
        "sharpe": 0.0121,
        "beta": 1.0358,
        "ter": 1.17,
@@ -1672,7 +1672,7 @@
         "invested": 6000,
         "value": 7572,
         "cost": 207.9,
-        "yardValue": 8400
+        "yardValue": 8391
        }
       }
      ]
