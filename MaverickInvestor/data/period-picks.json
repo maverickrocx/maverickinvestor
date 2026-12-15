@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-12",
+ "asOf": "2026-12-15",
  "weights": {
   "xirr": 0.3,
   "vsBench": 0.25,
@@ -10,8 +10,8 @@
  "sipAmount": 100.0,
  "periods": {
   "1": {
-   "start": "2025-12-10",
-   "end": "2026-12-10",
+   "start": "2025-12-14",
+   "end": "2026-12-14",
    "categories": {
     "largeCap": {
      "yardstick": "Nifty 50",
@@ -23,20 +23,20 @@
        "label": "Axis Large Cap",
        "schemeCode": 120465,
        "score": 86.2,
-       "xirr": 0.1927,
-       "cagr": 0.0691,
-       "vsBench": 0.0624,
-       "sharpe": 0.0908,
-       "beta": 0.966,
+       "xirr": 0.2091,
+       "cagr": 0.0697,
+       "vsBench": 0.0652,
+       "sharpe": 0.0955,
+       "beta": 0.9675,
        "ter": 0.88,
        "maxdd": -0.1401,
        "beatMonths": 0.6667,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1327,
+        "value": 1340,
         "cost": 5.8,
-        "yardValue": 1283
+        "yardValue": 1292
        }
       },
       {
@@ -44,20 +44,20 @@
        "label": "Mirae Asset Large Cap",
        "schemeCode": 118825,
        "score": 61.2,
-       "xirr": 0.1492,
-       "cagr": 0.0345,
-       "vsBench": 0.0278,
-       "sharpe": -0.123,
-       "beta": 1.0156,
+       "xirr": 0.1603,
+       "cagr": 0.0301,
+       "vsBench": 0.0255,
+       "sharpe": -0.1511,
+       "beta": 1.0149,
        "ter": 0.75,
        "maxdd": -0.1573,
        "beatMonths": 0.75,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1299,
+        "value": 1308,
         "cost": 4.9,
-        "yardValue": 1283
+        "yardValue": 1292
        }
       },
       {
@@ -65,20 +65,20 @@
        "label": "Nippon India Large Cap",
        "schemeCode": 118632,
        "score": 61.2,
-       "xirr": 0.1412,
-       "cagr": 0.0352,
-       "vsBench": 0.0285,
-       "sharpe": -0.1277,
-       "beta": 0.94,
+       "xirr": 0.1518,
+       "cagr": 0.0315,
+       "vsBench": 0.027,
+       "sharpe": -0.1514,
+       "beta": 0.9398,
        "ter": 0.81,
        "maxdd": -0.1383,
        "beatMonths": 0.6667,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1294,
+        "value": 1302,
         "cost": 5.2,
-        "yardValue": 1283
+        "yardValue": 1292
        }
       },
       {
@@ -86,20 +86,20 @@
        "label": "Axis Nifty 100 Index",
        "schemeCode": 147666,
        "score": 36.2,
-       "xirr": 0.1218,
-       "cagr": 0.0208,
-       "vsBench": 0.0141,
-       "sharpe": -0.2241,
-       "beta": 0.9918,
+       "xirr": 0.1307,
+       "cagr": 0.0162,
+       "vsBench": 0.0117,
+       "sharpe": -0.2541,
+       "beta": 0.9913,
        "ter": 0.26,
        "maxdd": -0.1495,
        "beatMonths": 0.6667,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1281,
+        "value": 1288,
         "cost": 1.7,
-        "yardValue": 1283
+        "yardValue": 1292
        }
       },
       {
@@ -107,20 +107,20 @@
        "label": "ICICI Pru Bluechip (Large Cap)",
        "schemeCode": 120586,
        "score": 5.0,
-       "xirr": 0.1,
-       "cagr": -0.0005,
-       "vsBench": -0.0072,
-       "sharpe": -0.3916,
-       "beta": 0.9721,
+       "xirr": 0.1151,
+       "cagr": -0.0001,
+       "vsBench": -0.0046,
+       "sharpe": -0.3875,
+       "beta": 0.971,
        "ter": 1.0,
        "maxdd": -0.1424,
-       "beatMonths": 0.5,
+       "beatMonths": 0.5833,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1267,
+        "value": 1278,
         "cost": 6.4,
-        "yardValue": 1283
+        "yardValue": 1292
        }
       }
      ]
@@ -135,20 +135,20 @@
        "label": "HDFC Flexi Cap",
        "schemeCode": 118955,
        "score": 81.7,
-       "xirr": 0.2064,
-       "cagr": 0.0885,
-       "vsBench": 0.0528,
-       "sharpe": 0.227,
-       "beta": 0.9319,
+       "xirr": 0.2234,
+       "cagr": 0.0918,
+       "vsBench": 0.0652,
+       "sharpe": 0.2503,
+       "beta": 0.9327,
        "ter": 0.74,
        "maxdd": -0.1332,
        "beatMonths": 0.75,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1336,
+        "value": 1349,
         "cost": 4.9,
-        "yardValue": 1276
+        "yardValue": 1280
        }
       },
       {
@@ -156,20 +156,20 @@
        "label": "Aditya Birla SL Flexi Cap",
        "schemeCode": 120564,
        "score": 75.8,
-       "xirr": 0.181,
-       "cagr": 0.1054,
-       "vsBench": 0.0697,
-       "sharpe": 0.339,
-       "beta": 0.9176,
+       "xirr": 0.1798,
+       "cagr": 0.095,
+       "vsBench": 0.0684,
+       "sharpe": 0.271,
+       "beta": 0.9174,
        "ter": 0.89,
        "maxdd": -0.1279,
-       "beatMonths": 0.8333,
+       "beatMonths": 0.75,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1319,
+        "value": 1321,
         "cost": 6.0,
-        "yardValue": 1276
+        "yardValue": 1280
        }
       },
       {
@@ -177,73 +177,94 @@
        "label": "UTI Flexi Cap",
        "schemeCode": 120662,
        "score": 60.0,
-       "xirr": 0.2063,
-       "cagr": 0.0715,
-       "vsBench": 0.0358,
-       "sharpe": 0.1125,
-       "beta": 0.9582,
+       "xirr": 0.2112,
+       "cagr": 0.0631,
+       "vsBench": 0.0365,
+       "sharpe": 0.0589,
+       "beta": 0.959,
        "ter": 1.17,
-       "maxdd": -0.1731,
+       "maxdd": -0.172,
        "beatMonths": 0.5833,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1336,
-        "cost": 7.9,
-        "yardValue": 1276
+        "value": 1341,
+        "cost": 7.8,
+        "yardValue": 1280
        }
       },
       {
        "rank": 4,
+       "label": "DSP Flexi Cap",
+       "schemeCode": 119076,
+       "score": 42.5,
+       "xirr": 0.1661,
+       "cagr": 0.0539,
+       "vsBench": 0.0273,
+       "sharpe": 0.0022,
+       "beta": 1.0153,
+       "ter": 0.86,
+       "maxdd": -0.1441,
+       "beatMonths": 0.5833,
+       "months": 12,
+       "sip": {
+        "invested": 1200,
+        "value": 1312,
+        "cost": 5.6,
+        "yardValue": 1280
+       }
+      },
+      {
+       "rank": 5,
        "label": "Kotak Flexicap",
        "schemeCode": 120166,
-       "score": 48.3,
-       "xirr": 0.1229,
-       "cagr": 0.0548,
-       "vsBench": 0.0191,
-       "sharpe": 0.011,
-       "beta": 0.9659,
+       "score": 40.8,
+       "xirr": 0.1303,
+       "cagr": 0.046,
+       "vsBench": 0.0193,
+       "sharpe": -0.0439,
+       "beta": 0.9675,
        "ter": 0.66,
        "maxdd": -0.1416,
        "beatMonths": 0.6667,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1282,
+        "value": 1288,
         "cost": 4.3,
-        "yardValue": 1276
-       }
-      },
-      {
-       "rank": 5,
-       "label": "DSP Flexi Cap",
-       "schemeCode": 119076,
-       "score": 35.0,
-       "xirr": 0.1524,
-       "cagr": 0.0545,
-       "vsBench": 0.0188,
-       "sharpe": 0.005,
-       "beta": 1.0145,
-       "ter": 0.86,
-       "maxdd": -0.1441,
-       "beatMonths": 0.5,
-       "months": 12,
-       "sip": {
-        "invested": 1200,
-        "value": 1301,
-        "cost": 5.7,
-        "yardValue": 1276
+        "yardValue": 1280
        }
       },
       {
        "rank": 6,
+       "label": "Parag Parikh Flexi Cap",
+       "schemeCode": 122639,
+       "score": 29.2,
+       "xirr": 0.1217,
+       "cagr": 0.0277,
+       "vsBench": 0.001,
+       "sharpe": -0.3187,
+       "beta": 0.6231,
+       "ter": 0.68,
+       "maxdd": -0.1058,
+       "beatMonths": 0.5,
+       "months": 12,
+       "sip": {
+        "invested": 1200,
+        "value": 1281,
+        "cost": 4.4,
+        "yardValue": 1280
+       }
+      },
+      {
+       "rank": 7,
        "label": "Axis Nifty 500 Index",
        "schemeCode": 152731,
-       "score": 29.2,
-       "xirr": 0.1137,
-       "cagr": 0.0357,
+       "score": 20.0,
+       "xirr": 0.1184,
+       "cagr": 0.0266,
        "vsBench": 0.0,
-       "sharpe": -0.1228,
+       "sharpe": -0.1816,
        "beta": 1.0,
        "ter": 0.17,
        "maxdd": -0.1486,
@@ -251,30 +272,9 @@
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1276,
+        "value": 1280,
         "cost": 1.1,
-        "yardValue": 1276
-       }
-      },
-      {
-       "rank": 7,
-       "label": "Parag Parikh Flexi Cap",
-       "schemeCode": 122639,
-       "score": 20.0,
-       "xirr": 0.108,
-       "cagr": 0.0215,
-       "vsBench": -0.0141,
-       "sharpe": -0.3822,
-       "beta": 0.6221,
-       "ter": 0.68,
-       "maxdd": -0.1058,
-       "beatMonths": 0.4167,
-       "months": 12,
-       "sip": {
-        "invested": 1200,
-        "value": 1272,
-        "cost": 4.4,
-        "yardValue": 1276
+        "yardValue": 1280
        }
       }
      ]
@@ -289,18 +289,18 @@
        "label": "Kotak Emerging Equity",
        "schemeCode": 120505,
        "score": 86.7,
-       "xirr": 0.1968,
-       "cagr": 0.1458,
-       "vsBench": 0.0912,
-       "sharpe": 0.5615,
-       "beta": 0.8648,
+       "xirr": 0.1957,
+       "cagr": 0.1297,
+       "vsBench": 0.0937,
+       "sharpe": 0.4671,
+       "beta": 0.865,
        "ter": 0.54,
        "maxdd": -0.1087,
        "beatMonths": 0.6667,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1329,
+        "value": 1331,
         "cost": 3.7,
         "yardValue": 1251
        }
@@ -309,19 +309,19 @@
        "rank": 2,
        "label": "Motilal Oswal Midcap",
        "schemeCode": 127042,
-       "score": 60.0,
-       "xirr": 0.2378,
-       "cagr": 0.096,
-       "vsBench": 0.0414,
-       "sharpe": 0.2468,
+       "score": 51.7,
+       "xirr": 0.2185,
+       "cagr": 0.0592,
+       "vsBench": 0.0232,
+       "sharpe": 0.0633,
        "beta": 1.077,
        "ter": 0.9,
        "maxdd": -0.1997,
-       "beatMonths": 0.5833,
+       "beatMonths": 0.5,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1356,
+        "value": 1346,
         "cost": 6.1,
         "yardValue": 1251
        }
@@ -330,20 +330,20 @@
        "rank": 3,
        "label": "Edelweiss Mid Cap",
        "schemeCode": 140228,
-       "score": 38.3,
-       "xirr": 0.0974,
-       "cagr": 0.0743,
-       "vsBench": 0.0197,
-       "sharpe": 0.1321,
-       "beta": 0.9206,
+       "score": 46.7,
+       "xirr": 0.1018,
+       "cagr": 0.0609,
+       "vsBench": 0.0249,
+       "sharpe": 0.051,
+       "beta": 0.9209,
        "ter": 0.71,
        "maxdd": -0.1281,
        "beatMonths": 0.5833,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1265,
-        "cost": 4.8,
+        "value": 1269,
+        "cost": 4.7,
         "yardValue": 1251
        }
       },
@@ -352,18 +352,18 @@
        "label": "HDFC Mid-Cap Opportunities",
        "schemeCode": 118989,
        "score": 15.0,
-       "xirr": 0.0911,
-       "cagr": 0.0528,
-       "vsBench": -0.0018,
-       "sharpe": -0.0122,
-       "beta": 0.8216,
+       "xirr": 0.0987,
+       "cagr": 0.0467,
+       "vsBench": 0.0107,
+       "sharpe": -0.0529,
+       "beta": 0.822,
        "ter": 0.73,
        "maxdd": -0.1257,
        "beatMonths": 0.5,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1261,
+        "value": 1267,
         "cost": 4.8,
         "yardValue": 1251
        }
@@ -380,53 +380,74 @@
        "label": "Axis Small Cap",
        "schemeCode": 125354,
        "score": 90.0,
-       "xirr": 0.2228,
-       "cagr": 0.1616,
-       "vsBench": 0.0385,
-       "sharpe": 0.6389,
-       "beta": 0.8157,
+       "xirr": 0.2205,
+       "cagr": 0.1474,
+       "vsBench": 0.0468,
+       "sharpe": 0.5593,
+       "beta": 0.8148,
        "ter": 0.69,
        "maxdd": -0.1266,
        "beatMonths": 0.8333,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1346,
+        "value": 1347,
         "cost": 4.8,
-        "yardValue": 1304
+        "yardValue": 1298
        }
       },
       {
        "rank": 2,
+       "label": "Kotak Small Cap",
+       "schemeCode": 120164,
+       "score": 62.0,
+       "xirr": 0.166,
+       "cagr": 0.1088,
+       "vsBench": 0.0082,
+       "sharpe": 0.3348,
+       "beta": 0.8449,
+       "ter": 0.63,
+       "maxdd": -0.1363,
+       "beatMonths": 0.6667,
+       "months": 12,
+       "sip": {
+        "invested": 1200,
+        "value": 1312,
+        "cost": 4.3,
+        "yardValue": 1298
+       }
+      },
+      {
+       "rank": 3,
        "label": "Quant Small Cap",
        "schemeCode": 120828,
-       "score": 64.0,
-       "xirr": 0.1722,
-       "cagr": 0.1426,
-       "vsBench": 0.0195,
-       "sharpe": 0.5172,
-       "beta": 0.841,
+       "score": 52.0,
+       "xirr": 0.1485,
+       "cagr": 0.1166,
+       "vsBench": 0.016,
+       "sharpe": 0.3748,
+       "beta": 0.8406,
        "ter": 0.94,
        "maxdd": -0.1387,
        "beatMonths": 0.5833,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1314,
+        "value": 1300,
         "cost": 6.7,
-        "yardValue": 1304
+        "yardValue": 1298
        }
       },
       {
-       "rank": 3,
+       "rank": 4,
        "label": "SBI Small Cap",
        "schemeCode": 125497,
-       "score": 47.0,
-       "xirr": 0.169,
-       "cagr": 0.1126,
-       "vsBench": -0.0104,
-       "sharpe": 0.3618,
-       "beta": 0.8025,
+       "score": 44.0,
+       "xirr": 0.167,
+       "cagr": 0.1036,
+       "vsBench": 0.003,
+       "sharpe": 0.3071,
+       "beta": 0.8024,
        "ter": 0.81,
        "maxdd": -0.1309,
        "beatMonths": 0.5833,
@@ -435,49 +456,28 @@
         "invested": 1200,
         "value": 1312,
         "cost": 5.6,
-        "yardValue": 1304
+        "yardValue": 1298
        }
       },
       {
-       "rank": 4,
+       "rank": 5,
        "label": "Nippon India Small Cap",
        "schemeCode": 118778,
-       "score": 45.0,
-       "xirr": 0.1457,
-       "cagr": 0.1236,
-       "vsBench": 0.0005,
-       "sharpe": 0.4188,
-       "beta": 0.868,
+       "score": 36.0,
+       "xirr": 0.1407,
+       "cagr": 0.1076,
+       "vsBench": 0.007,
+       "sharpe": 0.3284,
+       "beta": 0.8683,
        "ter": 0.68,
        "maxdd": -0.1237,
        "beatMonths": 0.5,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1296,
+        "value": 1295,
         "cost": 4.7,
-        "yardValue": 1304
-       }
-      },
-      {
-       "rank": 5,
-       "label": "Kotak Small Cap",
-       "schemeCode": 120164,
-       "score": 38.0,
-       "xirr": 0.1496,
-       "cagr": 0.1084,
-       "vsBench": -0.0147,
-       "sharpe": 0.3321,
-       "beta": 0.8451,
-       "ter": 0.63,
-       "maxdd": -0.1363,
-       "beatMonths": 0.6667,
-       "months": 12,
-       "sip": {
-        "invested": 1200,
-        "value": 1299,
-        "cost": 4.4,
-        "yardValue": 1304
+        "yardValue": 1298
        }
       },
       {
@@ -485,10 +485,10 @@
        "label": "HDFC Small Cap",
        "schemeCode": 130503,
        "score": 16.0,
-       "xirr": 0.0338,
-       "cagr": 0.0004,
-       "vsBench": -0.1227,
-       "sharpe": -0.3436,
+       "xirr": 0.03,
+       "cagr": -0.0141,
+       "vsBench": -0.1147,
+       "sharpe": -0.4404,
        "beta": 0.7704,
        "ter": 0.79,
        "maxdd": -0.1521,
@@ -496,9 +496,9 @@
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1223,
+        "value": 1221,
         "cost": 5.2,
-        "yardValue": 1304
+        "yardValue": 1298
        }
       }
      ]
@@ -510,86 +510,86 @@
      "ranked": [
       {
        "rank": 1,
-       "label": "Axis Gold FoF",
-       "schemeCode": 120473,
-       "score": 76.7,
-       "xirr": -0.1991,
-       "cagr": -0.0069,
-       "vsBench": 0.0005,
-       "sharpe": -0.016,
-       "beta": 0.9789,
-       "ter": 0.47,
-       "maxdd": -0.3244,
-       "beatMonths": 0.6667,
-       "months": 12,
-       "sip": {
-        "invested": 1200,
-        "value": 1061,
-        "cost": 3.0,
-        "yardValue": 1059
-       }
-      },
-      {
-       "rank": 2,
        "label": "Kotak Gold FoF",
        "schemeCode": 119781,
-       "score": 75.0,
-       "xirr": -0.1993,
-       "cagr": -0.0066,
-       "vsBench": 0.0007,
-       "sharpe": -0.0585,
-       "beta": 0.981,
+       "score": 76.7,
+       "xirr": -0.2326,
+       "cagr": -0.0712,
+       "vsBench": -0.0001,
+       "sharpe": -0.2725,
+       "beta": 0.9809,
        "ter": 0.15,
        "maxdd": -0.3147,
        "beatMonths": 0.4167,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1061,
+        "value": 1034,
         "cost": 1.0,
-        "yardValue": 1059
+        "yardValue": 1032
        }
       },
       {
-       "rank": 3,
-       "label": "SBI Gold FoF",
-       "schemeCode": 119788,
-       "score": 33.3,
-       "xirr": -0.2044,
-       "cagr": -0.0073,
-       "vsBench": -0.0,
-       "sharpe": -0.0675,
-       "beta": 1.0117,
-       "ter": 0.24,
-       "maxdd": -0.3155,
+       "rank": 2,
+       "label": "Axis Gold FoF",
+       "schemeCode": 120473,
+       "score": 75.0,
+       "xirr": -0.2333,
+       "cagr": -0.0705,
+       "vsBench": 0.0006,
+       "sharpe": -0.202,
+       "beta": 0.9786,
+       "ter": 0.47,
+       "maxdd": -0.3244,
        "beatMonths": 0.5,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1057,
-        "cost": 1.5,
-        "yardValue": 1059
+        "value": 1033,
+        "cost": 3.0,
+        "yardValue": 1032
        }
       },
       {
-       "rank": 4,
+       "rank": 3,
        "label": "Nippon India Gold Savings FoF",
        "schemeCode": 118663,
-       "score": 15.0,
-       "xirr": -0.2047,
-       "cagr": -0.0084,
-       "vsBench": -0.0011,
-       "sharpe": -0.0998,
-       "beta": 1.0285,
+       "score": 25.0,
+       "xirr": -0.2379,
+       "cagr": -0.0713,
+       "vsBench": -0.0003,
+       "sharpe": -0.3275,
+       "beta": 1.0283,
        "ter": 0.12,
        "maxdd": -0.3168,
        "beatMonths": 0.5833,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1057,
+        "value": 1030,
         "cost": 0.8,
-        "yardValue": 1059
+        "yardValue": 1032
+       }
+      },
+      {
+       "rank": 4,
+       "label": "SBI Gold FoF",
+       "schemeCode": 119788,
+       "score": 23.3,
+       "xirr": -0.2386,
+       "cagr": -0.0712,
+       "vsBench": -0.0002,
+       "sharpe": -0.2802,
+       "beta": 1.0122,
+       "ter": 0.24,
+       "maxdd": -0.3155,
+       "beatMonths": 0.5,
+       "months": 12,
+       "sip": {
+        "invested": 1200,
+        "value": 1030,
+        "cost": 1.5,
+        "yardValue": 1032
        }
       }
      ]
@@ -603,84 +603,84 @@
        "rank": 1,
        "label": "ICICI Pru Corporate Bond",
        "schemeCode": 120692,
-       "score": 82.0,
-       "xirr": 0.0457,
-       "cagr": 0.047,
-       "vsBench": 0.0044,
-       "sharpe": -1.1307,
-       "beta": 0.9893,
+       "score": 88.0,
+       "xirr": 0.0484,
+       "cagr": 0.049,
+       "vsBench": 0.0045,
+       "sharpe": -0.9924,
+       "beta": 0.9916,
        "ter": 0.37,
        "maxdd": -0.0101,
        "beatMonths": 0.5833,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1231,
+        "value": 1233,
         "cost": 2.5,
-        "yardValue": 1228
+        "yardValue": 1230
        }
       },
       {
        "rank": 2,
        "label": "Axis Corporate Bond",
        "schemeCode": 141588,
-       "score": 75.5,
-       "xirr": 0.046,
-       "cagr": 0.0466,
-       "vsBench": 0.004,
-       "sharpe": -1.2979,
-       "beta": 0.9239,
+       "score": 69.5,
+       "xirr": 0.0481,
+       "cagr": 0.0487,
+       "vsBench": 0.0043,
+       "sharpe": -1.142,
+       "beta": 0.9226,
        "ter": 0.39,
        "maxdd": -0.0062,
        "beatMonths": 0.5,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1231,
+        "value": 1233,
         "cost": 2.6,
-        "yardValue": 1228
+        "yardValue": 1230
        }
       },
       {
        "rank": 3,
        "label": "HDFC Short Term Debt",
        "schemeCode": 119016,
-       "score": 48.5,
-       "xirr": 0.0441,
-       "cagr": 0.0454,
+       "score": 52.5,
+       "xirr": 0.0457,
+       "cagr": 0.0472,
        "vsBench": 0.0028,
-       "sharpe": -1.5181,
-       "beta": 0.8051,
+       "sharpe": -1.3621,
+       "beta": 0.8041,
        "ter": 0.39,
        "maxdd": -0.0062,
        "beatMonths": 0.4167,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1230,
+        "value": 1231,
         "cost": 2.6,
-        "yardValue": 1228
+        "yardValue": 1230
        }
       },
       {
        "rank": 4,
        "label": "Kotak Corporate Bond",
        "schemeCode": 133791,
-       "score": 48.0,
-       "xirr": 0.0426,
-       "cagr": 0.0424,
+       "score": 44.0,
+       "xirr": 0.0445,
+       "cagr": 0.0442,
        "vsBench": -0.0002,
-       "sharpe": -1.5152,
-       "beta": 0.9335,
+       "sharpe": -1.3799,
+       "beta": 0.933,
        "ter": 0.36,
        "maxdd": -0.0071,
        "beatMonths": 0.4167,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1229,
+        "value": 1230,
         "cost": 2.4,
-        "yardValue": 1228
+        "yardValue": 1230
        }
       },
       {
@@ -688,20 +688,20 @@
        "label": "Aditya Birla SL Corporate Bond",
        "schemeCode": 119533,
        "score": 40.0,
-       "xirr": 0.0383,
-       "cagr": 0.0384,
+       "xirr": 0.0407,
+       "cagr": 0.0402,
        "vsBench": -0.0042,
-       "sharpe": -1.3791,
-       "beta": 1.1512,
+       "sharpe": -1.2733,
+       "beta": 1.1514,
        "ter": 0.34,
        "maxdd": -0.0126,
        "beatMonths": 0.3333,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1226,
+        "value": 1228,
         "cost": 2.2,
-        "yardValue": 1228
+        "yardValue": 1230
        }
       },
       {
@@ -709,20 +709,20 @@
        "label": "HDFC Corporate Bond",
        "schemeCode": 118987,
        "score": 6.0,
-       "xirr": 0.0355,
-       "cagr": 0.0357,
-       "vsBench": -0.0069,
-       "sharpe": -1.5685,
-       "beta": 1.1971,
+       "xirr": 0.0376,
+       "cagr": 0.0373,
+       "vsBench": -0.0071,
+       "sharpe": -1.4676,
+       "beta": 1.1974,
        "ter": 0.38,
        "maxdd": -0.0149,
        "beatMonths": 0.3333,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1224,
+        "value": 1226,
         "cost": 2.5,
-        "yardValue": 1228
+        "yardValue": 1230
        }
       }
      ]
@@ -730,8 +730,8 @@
    }
   },
   "3": {
-   "start": "2023-12-10",
-   "end": "2026-12-10",
+   "start": "2023-12-14",
+   "end": "2026-12-14",
    "categories": {
     "largeCap": {
      "yardstick": "Nifty 50",
@@ -743,20 +743,20 @@
        "label": "Nippon India Large Cap",
        "schemeCode": 118632,
        "score": 72.5,
-       "xirr": 0.0785,
-       "cagr": 0.1154,
-       "vsBench": 0.0355,
-       "sharpe": 0.4076,
-       "beta": 0.9857,
+       "xirr": 0.0827,
+       "cagr": 0.1135,
+       "vsBench": 0.0339,
+       "sharpe": 0.3967,
+       "beta": 0.9858,
        "ter": 0.81,
        "maxdd": -0.1537,
        "beatMonths": 0.6111,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4061,
-        "cost": 48.2,
-        "yardValue": 3938
+        "value": 4090,
+        "cost": 48.1,
+        "yardValue": 3969
        }
       },
       {
@@ -764,20 +764,20 @@
        "label": "Axis Large Cap",
        "schemeCode": 120465,
        "score": 63.8,
-       "xirr": 0.0838,
-       "cagr": 0.1023,
-       "vsBench": 0.0224,
-       "sharpe": 0.3232,
-       "beta": 0.9685,
+       "xirr": 0.09,
+       "cagr": 0.1019,
+       "vsBench": 0.0223,
+       "sharpe": 0.322,
+       "beta": 0.9692,
        "ter": 0.88,
        "maxdd": -0.155,
        "beatMonths": 0.5556,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4093,
-        "cost": 51.5,
-        "yardValue": 3938
+        "value": 4135,
+        "cost": 51.4,
+        "yardValue": 3969
        }
       },
       {
@@ -785,20 +785,20 @@
        "label": "ICICI Pru Bluechip (Large Cap)",
        "schemeCode": 120586,
        "score": 51.2,
-       "xirr": 0.0609,
-       "cagr": 0.1036,
-       "vsBench": 0.0237,
-       "sharpe": 0.3425,
-       "beta": 0.9651,
+       "xirr": 0.0666,
+       "cagr": 0.1031,
+       "vsBench": 0.0235,
+       "sharpe": 0.3411,
+       "beta": 0.9647,
        "ter": 1.0,
        "maxdd": -0.1539,
-       "beatMonths": 0.5833,
+       "beatMonths": 0.6111,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 3954,
+        "value": 3991,
         "cost": 59.0,
-        "yardValue": 3938
+        "yardValue": 3969
        }
       },
       {
@@ -806,20 +806,20 @@
        "label": "Mirae Asset Large Cap",
        "schemeCode": 118825,
        "score": 47.5,
-       "xirr": 0.0789,
-       "cagr": 0.0971,
-       "vsBench": 0.0172,
-       "sharpe": 0.2881,
-       "beta": 1.0108,
+       "xirr": 0.0835,
+       "cagr": 0.0979,
+       "vsBench": 0.0183,
+       "sharpe": 0.2953,
+       "beta": 1.0105,
        "ter": 0.75,
        "maxdd": -0.1585,
        "beatMonths": 0.6667,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4063,
-        "cost": 44.4,
-        "yardValue": 3938
+        "value": 4095,
+        "cost": 44.3,
+        "yardValue": 3969
        }
       },
       {
@@ -827,20 +827,20 @@
        "label": "Axis Nifty 100 Index",
        "schemeCode": 147666,
        "score": 15.0,
-       "xirr": 0.0598,
-       "cagr": 0.0882,
-       "vsBench": 0.0083,
-       "sharpe": 0.218,
-       "beta": 1.0221,
+       "xirr": 0.0636,
+       "cagr": 0.087,
+       "vsBench": 0.0074,
+       "sharpe": 0.2118,
+       "beta": 1.0219,
        "ter": 0.26,
        "maxdd": -0.1727,
        "beatMonths": 0.6111,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 3948,
+        "value": 3973,
         "cost": 15.1,
-        "yardValue": 3938
+        "yardValue": 3969
        }
       }
      ]
@@ -855,20 +855,20 @@
        "label": "HDFC Flexi Cap",
        "schemeCode": 118955,
        "score": 92.0,
-       "xirr": 0.123,
-       "cagr": 0.156,
-       "vsBench": 0.0337,
-       "sharpe": 0.7422,
-       "beta": 0.9631,
+       "xirr": 0.1292,
+       "cagr": 0.1565,
+       "vsBench": 0.0358,
+       "sharpe": 0.7482,
+       "beta": 0.9636,
        "ter": 0.74,
        "maxdd": -0.1332,
        "beatMonths": 0.6111,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4338,
+        "value": 4384,
         "cost": 45.7,
-        "yardValue": 4156
+        "yardValue": 4182
        }
       },
       {
@@ -876,20 +876,20 @@
        "label": "Aditya Birla SL Flexi Cap",
        "schemeCode": 120564,
        "score": 67.0,
-       "xirr": 0.1214,
-       "cagr": 0.1464,
-       "vsBench": 0.024,
-       "sharpe": 0.6222,
-       "beta": 1.0466,
+       "xirr": 0.1217,
+       "cagr": 0.1425,
+       "vsBench": 0.0217,
+       "sharpe": 0.5993,
+       "beta": 1.0452,
        "ter": 0.89,
        "maxdd": -0.1702,
        "beatMonths": 0.5278,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4328,
+        "value": 4335,
         "cost": 55.0,
-        "yardValue": 4156
+        "yardValue": 4182
        }
       },
       {
@@ -897,83 +897,83 @@
        "label": "Parag Parikh Flexi Cap",
        "schemeCode": 122639,
        "score": 49.0,
-       "xirr": 0.0763,
-       "cagr": 0.1197,
-       "vsBench": -0.0026,
-       "sharpe": 0.5597,
-       "beta": 0.7177,
+       "xirr": 0.0809,
+       "cagr": 0.1191,
+       "vsBench": -0.0017,
+       "sharpe": 0.5545,
+       "beta": 0.718,
        "ter": 0.68,
        "maxdd": -0.1098,
        "beatMonths": 0.4444,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4047,
+        "value": 4076,
         "cost": 41.1,
-        "yardValue": 4156
+        "yardValue": 4182
        }
       },
       {
        "rank": 4,
        "label": "Kotak Flexicap",
        "schemeCode": 120166,
-       "score": 41.0,
-       "xirr": 0.0805,
-       "cagr": 0.1166,
-       "vsBench": -0.0058,
-       "sharpe": 0.3994,
-       "beta": 1.0918,
+       "score": 47.0,
+       "xirr": 0.0838,
+       "cagr": 0.1146,
+       "vsBench": -0.0062,
+       "sharpe": 0.3886,
+       "beta": 1.0921,
        "ter": 0.66,
        "maxdd": -0.163,
        "beatMonths": 0.4444,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4073,
+        "value": 4096,
         "cost": 39.6,
-        "yardValue": 4156
+        "yardValue": 4182
        }
       },
       {
        "rank": 5,
        "label": "DSP Flexi Cap",
        "schemeCode": 119076,
-       "score": 27.0,
-       "xirr": 0.0807,
-       "cagr": 0.1075,
-       "vsBench": -0.0149,
-       "sharpe": 0.3465,
-       "beta": 1.1429,
+       "score": 33.0,
+       "xirr": 0.0858,
+       "cagr": 0.1051,
+       "vsBench": -0.0157,
+       "sharpe": 0.3327,
+       "beta": 1.1427,
        "ter": 0.86,
        "maxdd": -0.176,
        "beatMonths": 0.3889,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4074,
-        "cost": 51.1,
-        "yardValue": 4156
+        "value": 4109,
+        "cost": 51.0,
+        "yardValue": 4182
        }
       },
       {
        "rank": 6,
        "label": "UTI Flexi Cap",
        "schemeCode": 120662,
-       "score": 24.0,
-       "xirr": 0.0807,
-       "cagr": 0.0879,
-       "vsBench": -0.0344,
-       "sharpe": 0.2272,
-       "beta": 1.038,
+       "score": 12.0,
+       "xirr": 0.0835,
+       "cagr": 0.0868,
+       "vsBench": -0.0339,
+       "sharpe": 0.2211,
+       "beta": 1.0385,
        "ter": 1.17,
        "maxdd": -0.2008,
        "beatMonths": 0.4167,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4074,
+        "value": 4095,
         "cost": 68.5,
-        "yardValue": 4156
+        "yardValue": 4182
        }
       }
      ]
@@ -987,74 +987,53 @@
        "rank": 1,
        "label": "Kotak Emerging Equity",
        "schemeCode": 120505,
-       "score": 76.7,
-       "xirr": 0.1218,
-       "cagr": 0.1582,
-       "vsBench": 0.0414,
-       "sharpe": 0.6325,
-       "beta": 0.8471,
+       "score": 91.7,
+       "xirr": 0.1226,
+       "cagr": 0.1554,
+       "vsBench": 0.0438,
+       "sharpe": 0.6189,
+       "beta": 0.8472,
        "ter": 0.54,
        "maxdd": -0.1952,
        "beatMonths": 0.5833,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4331,
+        "value": 4341,
         "cost": 33.5,
-        "yardValue": 4020
+        "yardValue": 4025
        }
       },
       {
        "rank": 2,
        "label": "Edelweiss Mid Cap",
        "schemeCode": 140228,
-       "score": 75.0,
-       "xirr": 0.1049,
-       "cagr": 0.1668,
-       "vsBench": 0.0501,
-       "sharpe": 0.6384,
-       "beta": 0.9548,
+       "score": 68.3,
+       "xirr": 0.1069,
+       "cagr": 0.1615,
+       "vsBench": 0.0499,
+       "sharpe": 0.613,
+       "beta": 0.9549,
        "ter": 0.71,
        "maxdd": -0.2006,
        "beatMonths": 0.6111,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4224,
-        "cost": 45.1,
-        "yardValue": 4020
+        "value": 4241,
+        "cost": 45.0,
+        "yardValue": 4025
        }
       },
       {
        "rank": 3,
-       "label": "Motilal Oswal Midcap",
-       "schemeCode": 127042,
-       "score": 36.7,
-       "xirr": 0.095,
-       "cagr": 0.1585,
-       "vsBench": 0.0418,
-       "sharpe": 0.5658,
-       "beta": 0.879,
-       "ter": 0.9,
-       "maxdd": -0.2886,
-       "beatMonths": 0.5833,
-       "months": 36,
-       "sip": {
-        "invested": 3600,
-        "value": 4162,
-        "cost": 54.7,
-        "yardValue": 4020
-       }
-      },
-      {
-       "rank": 4,
        "label": "HDFC Mid-Cap Opportunities",
        "schemeCode": 118989,
-       "score": 11.7,
-       "xirr": 0.0926,
-       "cagr": 0.1392,
-       "vsBench": 0.0225,
-       "sharpe": 0.5322,
+       "score": 21.7,
+       "xirr": 0.0955,
+       "cagr": 0.1355,
+       "vsBench": 0.024,
+       "sharpe": 0.5123,
        "beta": 0.8507,
        "ter": 0.73,
        "maxdd": -0.1676,
@@ -1062,9 +1041,30 @@
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4147,
+        "value": 4169,
         "cost": 45.2,
-        "yardValue": 4020
+        "yardValue": 4025
+       }
+      },
+      {
+       "rank": 4,
+       "label": "Motilal Oswal Midcap",
+       "schemeCode": 127042,
+       "score": 18.3,
+       "xirr": 0.0908,
+       "cagr": 0.1514,
+       "vsBench": 0.0399,
+       "sharpe": 0.5334,
+       "beta": 0.8791,
+       "ter": 0.9,
+       "maxdd": -0.2886,
+       "beatMonths": 0.5556,
+       "months": 36,
+       "sip": {
+        "invested": 3600,
+        "value": 4140,
+        "cost": 54.6,
+        "yardValue": 4025
        }
       }
      ]
@@ -1079,31 +1079,52 @@
        "label": "Axis Small Cap",
        "schemeCode": 125354,
        "score": 92.0,
-       "xirr": 0.1183,
-       "cagr": 0.1377,
-       "vsBench": 0.0374,
-       "sharpe": 0.5113,
-       "beta": 0.7579,
+       "xirr": 0.1186,
+       "cagr": 0.1336,
+       "vsBench": 0.0391,
+       "sharpe": 0.4888,
+       "beta": 0.7577,
        "ter": 0.69,
        "maxdd": -0.1943,
        "beatMonths": 0.6389,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4308,
+        "value": 4316,
         "cost": 42.1,
-        "yardValue": 3982
+        "yardValue": 3969
        }
       },
       {
        "rank": 2,
+       "label": "Nippon India Small Cap",
+       "schemeCode": 118778,
+       "score": 63.0,
+       "xirr": 0.0794,
+       "cagr": 0.1117,
+       "vsBench": 0.0172,
+       "sharpe": 0.3465,
+       "beta": 0.8442,
+       "ter": 0.68,
+       "maxdd": -0.2421,
+       "beatMonths": 0.4722,
+       "months": 36,
+       "sip": {
+        "invested": 3600,
+        "value": 4069,
+        "cost": 40.5,
+        "yardValue": 3969
+       }
+      },
+      {
+       "rank": 3,
        "label": "Quant Small Cap",
        "schemeCode": 120828,
-       "score": 62.0,
-       "xirr": 0.0847,
-       "cagr": 0.1262,
-       "vsBench": 0.0258,
-       "sharpe": 0.4087,
+       "score": 56.0,
+       "xirr": 0.0778,
+       "cagr": 0.1198,
+       "vsBench": 0.0253,
+       "sharpe": 0.3771,
        "beta": 0.843,
        "ter": 0.94,
        "maxdd": -0.2442,
@@ -1111,30 +1132,9 @@
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4098,
+        "value": 4060,
         "cost": 55.5,
-        "yardValue": 3982
-       }
-      },
-      {
-       "rank": 3,
-       "label": "Nippon India Small Cap",
-       "schemeCode": 118778,
-       "score": 57.0,
-       "xirr": 0.0801,
-       "cagr": 0.1155,
-       "vsBench": 0.0151,
-       "sharpe": 0.3658,
-       "beta": 0.8441,
-       "ter": 0.68,
-       "maxdd": -0.2421,
-       "beatMonths": 0.4722,
-       "months": 36,
-       "sip": {
-        "invested": 3600,
-        "value": 4070,
-        "cost": 40.6,
-        "yardValue": 3982
+        "yardValue": 3969
        }
       },
       {
@@ -1142,10 +1142,10 @@
        "label": "SBI Small Cap",
        "schemeCode": 125497,
        "score": 43.0,
-       "xirr": 0.0739,
-       "cagr": 0.1002,
-       "vsBench": -0.0002,
-       "sharpe": 0.292,
+       "xirr": 0.0741,
+       "cagr": 0.0977,
+       "vsBench": 0.0032,
+       "sharpe": 0.2775,
        "beta": 0.7379,
        "ter": 0.81,
        "maxdd": -0.2242,
@@ -1153,9 +1153,9 @@
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4032,
+        "value": 4037,
         "cost": 47.4,
-        "yardValue": 3982
+        "yardValue": 3969
        }
       },
       {
@@ -1163,20 +1163,20 @@
        "label": "Kotak Small Cap",
        "schemeCode": 120164,
        "score": 36.0,
-       "xirr": 0.0646,
-       "cagr": 0.095,
-       "vsBench": -0.0053,
-       "sharpe": 0.2583,
-       "beta": 0.7815,
+       "xirr": 0.071,
+       "cagr": 0.097,
+       "vsBench": 0.0025,
+       "sharpe": 0.2713,
+       "beta": 0.7816,
        "ter": 0.63,
        "maxdd": -0.2467,
        "beatMonths": 0.4444,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 3976,
+        "value": 4018,
         "cost": 36.9,
-        "yardValue": 3982
+        "yardValue": 3969
        }
       },
       {
@@ -1184,10 +1184,10 @@
        "label": "HDFC Small Cap",
        "schemeCode": 130503,
        "score": 10.0,
-       "xirr": 0.0301,
-       "cagr": 0.0754,
+       "xirr": 0.0292,
+       "cagr": 0.0695,
        "vsBench": -0.0249,
-       "sharpe": 0.1397,
+       "sharpe": 0.1056,
        "beta": 0.8161,
        "ter": 0.79,
        "maxdd": -0.2261,
@@ -1195,9 +1195,9 @@
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 3772,
+        "value": 3768,
         "cost": 46.1,
-        "yardValue": 3982
+        "yardValue": 3969
        }
       }
      ]
@@ -1212,20 +1212,20 @@
        "label": "SBI Gold FoF",
        "schemeCode": 119788,
        "score": 70.0,
-       "xirr": 0.2014,
-       "cagr": 0.2649,
-       "vsBench": 0.001,
-       "sharpe": 0.9057,
-       "beta": 0.9942,
+       "xirr": 0.1839,
+       "cagr": 0.25,
+       "vsBench": 0.0014,
+       "sharpe": 0.8525,
+       "beta": 0.9945,
        "ter": 0.24,
        "maxdd": -0.3155,
-       "beatMonths": 0.5556,
+       "beatMonths": 0.5278,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4858,
+        "value": 4747,
         "cost": 19.6,
-        "yardValue": 4852
+        "yardValue": 4743
        }
       },
       {
@@ -1233,20 +1233,20 @@
        "label": "Kotak Gold FoF",
        "schemeCode": 119781,
        "score": 66.7,
-       "xirr": 0.2015,
-       "cagr": 0.2642,
-       "vsBench": 0.0003,
-       "sharpe": 0.8947,
-       "beta": 0.9976,
+       "xirr": 0.1847,
+       "cagr": 0.2487,
+       "vsBench": 0.0002,
+       "sharpe": 0.8405,
+       "beta": 0.9975,
        "ter": 0.15,
        "maxdd": -0.3147,
-       "beatMonths": 0.4444,
+       "beatMonths": 0.4722,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4858,
+        "value": 4752,
         "cost": 12.2,
-        "yardValue": 4852
+        "yardValue": 4743
        }
       },
       {
@@ -1254,20 +1254,20 @@
        "label": "Nippon India Gold Savings FoF",
        "schemeCode": 118663,
        "score": 53.3,
-       "xirr": 0.1998,
-       "cagr": 0.2639,
-       "vsBench": -0.0001,
-       "sharpe": 0.9289,
-       "beta": 1.0306,
+       "xirr": 0.1828,
+       "cagr": 0.2482,
+       "vsBench": -0.0003,
+       "sharpe": 0.8711,
+       "beta": 1.0304,
        "ter": 0.12,
        "maxdd": -0.3168,
        "beatMonths": 0.3889,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4847,
+        "value": 4739,
         "cost": 9.8,
-        "yardValue": 4852
+        "yardValue": 4743
        }
       },
       {
@@ -1275,20 +1275,20 @@
        "label": "Axis Gold FoF",
        "schemeCode": 120473,
        "score": 10.0,
-       "xirr": 0.1993,
-       "cagr": 0.2627,
+       "xirr": 0.1819,
+       "cagr": 0.2472,
        "vsBench": -0.0013,
-       "sharpe": 0.8217,
-       "beta": 0.9777,
+       "sharpe": 0.7727,
+       "beta": 0.9776,
        "ter": 0.47,
        "maxdd": -0.3244,
-       "beatMonths": 0.5278,
+       "beatMonths": 0.5,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 4843,
-        "cost": 38.3,
-        "yardValue": 4852
+        "value": 4733,
+        "cost": 38.2,
+        "yardValue": 4743
        }
       }
      ]
@@ -1302,21 +1302,21 @@
        "rank": 1,
        "label": "Axis Corporate Bond",
        "schemeCode": 141588,
-       "score": 80.5,
-       "xirr": 0.0638,
-       "cagr": 0.074,
-       "vsBench": 0.0036,
-       "sharpe": 0.7659,
-       "beta": 0.9761,
+       "score": 82.5,
+       "xirr": 0.0643,
+       "cagr": 0.0739,
+       "vsBench": 0.0035,
+       "sharpe": 0.7731,
+       "beta": 0.9756,
        "ter": 0.39,
        "maxdd": -0.0062,
        "beatMonths": 0.6111,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 3971,
-        "cost": 23.5,
-        "yardValue": 3947
+        "value": 3977,
+        "cost": 23.4,
+        "yardValue": 3953
        }
       },
       {
@@ -1324,20 +1324,20 @@
        "label": "ICICI Pru Corporate Bond",
        "schemeCode": 120692,
        "score": 68.0,
-       "xirr": 0.0624,
-       "cagr": 0.071,
-       "vsBench": 0.0006,
-       "sharpe": 0.6166,
-       "beta": 0.9024,
+       "xirr": 0.0632,
+       "cagr": 0.0713,
+       "vsBench": 0.0009,
+       "sharpe": 0.6575,
+       "beta": 0.9034,
        "ter": 0.37,
        "maxdd": -0.0101,
        "beatMonths": 0.4444,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 3963,
+        "value": 3970,
         "cost": 22.2,
-        "yardValue": 3947
+        "yardValue": 3953
        }
       },
       {
@@ -1345,41 +1345,41 @@
        "label": "HDFC Short Term Debt",
        "schemeCode": 119016,
        "score": 65.5,
-       "xirr": 0.0619,
-       "cagr": 0.0718,
-       "vsBench": 0.0014,
-       "sharpe": 0.7628,
-       "beta": 0.8275,
+       "xirr": 0.0623,
+       "cagr": 0.0715,
+       "vsBench": 0.0011,
+       "sharpe": 0.752,
+       "beta": 0.8271,
        "ter": 0.39,
        "maxdd": -0.0062,
        "beatMonths": 0.5,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 3960,
+        "value": 3965,
         "cost": 23.4,
-        "yardValue": 3947
+        "yardValue": 3953
        }
       },
       {
        "rank": 4,
        "label": "Kotak Corporate Bond",
        "schemeCode": 133791,
-       "score": 48.0,
-       "xirr": 0.0603,
-       "cagr": 0.071,
-       "vsBench": 0.0006,
-       "sharpe": 0.5739,
-       "beta": 0.9761,
+       "score": 46.0,
+       "xirr": 0.0608,
+       "cagr": 0.0709,
+       "vsBench": 0.0005,
+       "sharpe": 0.5818,
+       "beta": 0.9758,
        "ter": 0.36,
        "maxdd": -0.0071,
        "beatMonths": 0.4722,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 3950,
+        "value": 3956,
         "cost": 21.6,
-        "yardValue": 3947
+        "yardValue": 3953
        }
       },
       {
@@ -1387,20 +1387,20 @@
        "label": "Aditya Birla SL Corporate Bond",
        "schemeCode": 119533,
        "score": 32.0,
-       "xirr": 0.0555,
-       "cagr": 0.0678,
-       "vsBench": -0.0026,
-       "sharpe": 0.2407,
-       "beta": 1.1414,
+       "xirr": 0.0562,
+       "cagr": 0.0675,
+       "vsBench": -0.0029,
+       "sharpe": 0.2331,
+       "beta": 1.1416,
        "ter": 0.34,
        "maxdd": -0.0126,
        "beatMonths": 0.4722,
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 3922,
+        "value": 3928,
         "cost": 20.3,
-        "yardValue": 3947
+        "yardValue": 3953
        }
       },
       {
@@ -1408,10 +1408,10 @@
        "label": "HDFC Corporate Bond",
        "schemeCode": 118987,
        "score": 6.0,
-       "xirr": 0.0543,
-       "cagr": 0.0669,
-       "vsBench": -0.0035,
-       "sharpe": 0.1982,
+       "xirr": 0.0549,
+       "cagr": 0.0671,
+       "vsBench": -0.0033,
+       "sharpe": 0.2237,
        "beta": 1.1765,
        "ter": 0.38,
        "maxdd": -0.0149,
@@ -1419,9 +1419,9 @@
        "months": 36,
        "sip": {
         "invested": 3600,
-        "value": 3915,
+        "value": 3920,
         "cost": 22.7,
-        "yardValue": 3947
+        "yardValue": 3953
        }
       }
      ]
@@ -1429,8 +1429,8 @@
    }
   },
   "5": {
-   "start": "2021-12-10",
-   "end": "2026-12-10",
+   "start": "2021-12-14",
+   "end": "2026-12-14",
    "categories": {
     "largeCap": {
      "yardstick": "Nifty 50",
@@ -1442,20 +1442,20 @@
        "label": "Nippon India Large Cap",
        "schemeCode": 118632,
        "score": 85.0,
-       "xirr": 0.1337,
-       "cagr": 0.1455,
-       "vsBench": 0.0555,
-       "sharpe": 0.6006,
-       "beta": 0.9927,
+       "xirr": 0.1362,
+       "cagr": 0.1492,
+       "vsBench": 0.055,
+       "sharpe": 0.624,
+       "beta": 0.9911,
        "ter": 0.81,
        "maxdd": -0.1537,
        "beatMonths": 0.6833,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 8415,
-        "cost": 166.3,
-        "yardValue": 7537
+        "value": 8481,
+        "cost": 166.4,
+        "yardValue": 7601
        }
       },
       {
@@ -1463,20 +1463,20 @@
        "label": "ICICI Pru Bluechip (Large Cap)",
        "schemeCode": 120586,
        "score": 66.2,
-       "xirr": 0.1147,
-       "cagr": 0.1228,
-       "vsBench": 0.0328,
-       "sharpe": 0.4821,
-       "beta": 0.9415,
+       "xirr": 0.1181,
+       "cagr": 0.126,
+       "vsBench": 0.0318,
+       "sharpe": 0.5045,
+       "beta": 0.9418,
        "ter": 1.0,
        "maxdd": -0.1539,
-       "beatMonths": 0.6333,
+       "beatMonths": 0.65,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 8026,
+        "value": 8104,
         "cost": 199.1,
-        "yardValue": 7537
+        "yardValue": 7601
        }
       },
       {
@@ -1484,20 +1484,20 @@
        "label": "Mirae Asset Large Cap",
        "schemeCode": 118825,
        "score": 53.8,
-       "xirr": 0.1035,
-       "cagr": 0.0955,
-       "vsBench": 0.0054,
-       "sharpe": 0.2771,
-       "beta": 0.9859,
+       "xirr": 0.1063,
+       "cagr": 0.0986,
+       "vsBench": 0.0045,
+       "sharpe": 0.2989,
+       "beta": 0.9871,
        "ter": 0.75,
        "maxdd": -0.1637,
        "beatMonths": 0.5833,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 7803,
+        "value": 7866,
         "cost": 139.8,
-        "yardValue": 7537
+        "yardValue": 7601
        }
       },
       {
@@ -1505,20 +1505,20 @@
        "label": "Axis Nifty 100 Index",
        "schemeCode": 147666,
        "score": 26.2,
-       "xirr": 0.0949,
-       "cagr": 0.0931,
-       "vsBench": 0.0031,
-       "sharpe": 0.2531,
-       "beta": 1.013,
+       "xirr": 0.0972,
+       "cagr": 0.0966,
+       "vsBench": 0.0025,
+       "sharpe": 0.2763,
+       "beta": 1.0127,
        "ter": 0.26,
        "maxdd": -0.1727,
        "beatMonths": 0.6167,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 7636,
+        "value": 7688,
         "cost": 48.5,
-        "yardValue": 7537
+        "yardValue": 7601
        }
       },
       {
@@ -1526,27 +1526,27 @@
        "label": "Axis Large Cap",
        "schemeCode": 120465,
        "score": 18.8,
-       "xirr": 0.1016,
-       "cagr": 0.0781,
-       "vsBench": -0.0119,
-       "sharpe": 0.1536,
-       "beta": 0.9625,
+       "xirr": 0.1055,
+       "cagr": 0.0828,
+       "vsBench": -0.0113,
+       "sharpe": 0.1872,
+       "beta": 0.9635,
        "ter": 0.88,
        "maxdd": -0.2072,
        "beatMonths": 0.4833,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 7767,
+        "value": 7851,
         "cost": 160.3,
-        "yardValue": 7537
+        "yardValue": 7601
        }
       }
      ]
     },
     "flexiCap": {
      "yardstick": "average of funds we track",
-     "yardMaxdd": -0.1908,
+     "yardMaxdd": -0.1907,
      "hitVs": "average of our top 3",
      "ranked": [
       {
@@ -1554,20 +1554,20 @@
        "label": "HDFC Flexi Cap",
        "schemeCode": 118955,
        "score": 92.0,
-       "xirr": 0.1729,
-       "cagr": 0.1823,
-       "vsBench": 0.0621,
-       "sharpe": 0.9001,
-       "beta": 0.9653,
+       "xirr": 0.1765,
+       "cagr": 0.1857,
+       "vsBench": 0.0628,
+       "sharpe": 0.9228,
+       "beta": 0.9633,
        "ter": 0.74,
        "maxdd": -0.1332,
        "beatMonths": 0.6167,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 9274,
+        "value": 9375,
         "cost": 159.8,
-        "yardValue": 8391
+        "yardValue": 8450
        }
       },
       {
@@ -1575,20 +1575,20 @@
        "label": "Aditya Birla SL Flexi Cap",
        "schemeCode": 120564,
        "score": 67.0,
-       "xirr": 0.1494,
-       "cagr": 0.1301,
-       "vsBench": 0.0099,
-       "sharpe": 0.5091,
-       "beta": 1.0419,
+       "xirr": 0.1496,
+       "cagr": 0.1321,
+       "vsBench": 0.0092,
+       "sharpe": 0.5223,
+       "beta": 1.0406,
        "ter": 0.89,
        "maxdd": -0.1946,
        "beatMonths": 0.4667,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 8750,
-        "cost": 179.0,
-        "yardValue": 8391
+        "value": 8769,
+        "cost": 179.1,
+        "yardValue": 8450
        }
       },
       {
@@ -1596,20 +1596,20 @@
        "label": "Parag Parikh Flexi Cap",
        "schemeCode": 122639,
        "score": 62.0,
-       "xirr": 0.1309,
-       "cagr": 0.1186,
-       "vsBench": -0.0016,
-       "sharpe": 0.4962,
-       "beta": 0.786,
+       "xirr": 0.1337,
+       "cagr": 0.1206,
+       "vsBench": -0.0022,
+       "sharpe": 0.5114,
+       "beta": 0.7831,
        "ter": 0.68,
-       "maxdd": -0.1757,
+       "maxdd": -0.1749,
        "beatMonths": 0.45,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 8357,
+        "value": 8418,
         "cost": 139.1,
-        "yardValue": 8391
+        "yardValue": 8450
        }
       },
       {
@@ -1617,20 +1617,20 @@
        "label": "Kotak Flexicap",
        "schemeCode": 120166,
        "score": 46.0,
-       "xirr": 0.1223,
-       "cagr": 0.1216,
-       "vsBench": 0.0014,
-       "sharpe": 0.4337,
-       "beta": 1.0671,
+       "xirr": 0.1243,
+       "cagr": 0.1243,
+       "vsBench": 0.0015,
+       "sharpe": 0.4511,
+       "beta": 1.0688,
        "ter": 0.66,
        "maxdd": -0.1777,
        "beatMonths": 0.4167,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 8179,
+        "value": 8231,
         "cost": 130.5,
-        "yardValue": 8391
+        "yardValue": 8450
        }
       },
       {
@@ -1638,20 +1638,20 @@
        "label": "DSP Flexi Cap",
        "schemeCode": 119076,
        "score": 27.0,
-       "xirr": 0.1241,
-       "cagr": 0.1109,
-       "vsBench": -0.0093,
-       "sharpe": 0.3714,
-       "beta": 1.104,
+       "xirr": 0.1272,
+       "cagr": 0.1136,
+       "vsBench": -0.0092,
+       "sharpe": 0.389,
+       "beta": 1.1057,
        "ter": 0.86,
        "maxdd": -0.2158,
        "beatMonths": 0.3667,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 8216,
+        "value": 8291,
         "cost": 170.2,
-        "yardValue": 8391
+        "yardValue": 8450
        }
       },
       {
@@ -1659,20 +1659,20 @@
        "label": "UTI Flexi Cap",
        "schemeCode": 120662,
        "score": 6.0,
-       "xirr": 0.0915,
-       "cagr": 0.0578,
-       "vsBench": -0.0624,
-       "sharpe": 0.0121,
-       "beta": 1.0358,
+       "xirr": 0.0933,
+       "cagr": 0.0607,
+       "vsBench": -0.0621,
+       "sharpe": 0.0333,
+       "beta": 1.0386,
        "ter": 1.17,
        "maxdd": -0.2479,
        "beatMonths": 0.35,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 7572,
+        "value": 7613,
         "cost": 207.9,
-        "yardValue": 8391
+        "yardValue": 8450
        }
       }
      ]
@@ -1686,21 +1686,21 @@
        "rank": 1,
        "label": "Motilal Oswal Midcap",
        "schemeCode": 127042,
-       "score": 71.7,
-       "xirr": 0.1802,
-       "cagr": 0.1975,
-       "vsBench": 0.0504,
-       "sharpe": 0.7871,
-       "beta": 0.8941,
+       "score": 61.7,
+       "xirr": 0.1775,
+       "cagr": 0.195,
+       "vsBench": 0.0469,
+       "sharpe": 0.7748,
+       "beta": 0.8958,
        "ter": 0.9,
        "maxdd": -0.2886,
-       "beatMonths": 0.5167,
+       "beatMonths": 0.5,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 9444,
-        "cost": 207.7,
-        "yardValue": 8667
+        "value": 9397,
+        "cost": 207.6,
+        "yardValue": 8681
        }
       },
       {
@@ -1708,41 +1708,41 @@
        "label": "HDFC Mid-Cap Opportunities",
        "schemeCode": 118989,
        "score": 58.3,
-       "xirr": 0.1718,
-       "cagr": 0.1855,
-       "vsBench": 0.0384,
-       "sharpe": 0.8072,
-       "beta": 0.8736,
+       "xirr": 0.1736,
+       "cagr": 0.188,
+       "vsBench": 0.0398,
+       "sharpe": 0.8218,
+       "beta": 0.8721,
        "ter": 0.73,
        "maxdd": -0.1676,
        "beatMonths": 0.5667,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 9251,
+        "value": 9307,
         "cost": 165.9,
-        "yardValue": 8667
+        "yardValue": 8681
        }
       },
       {
        "rank": 3,
        "label": "Edelweiss Mid Cap",
        "schemeCode": 140228,
-       "score": 45.0,
-       "xirr": 0.179,
-       "cagr": 0.1767,
-       "vsBench": 0.0296,
-       "sharpe": 0.7079,
-       "beta": 0.942,
+       "score": 55.0,
+       "xirr": 0.1802,
+       "cagr": 0.1786,
+       "vsBench": 0.0304,
+       "sharpe": 0.7185,
+       "beta": 0.9435,
        "ter": 0.71,
        "maxdd": -0.2006,
        "beatMonths": 0.55,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 9415,
+        "value": 9460,
         "cost": 162.0,
-        "yardValue": 8667
+        "yardValue": 8681
        }
       },
       {
@@ -1750,20 +1750,20 @@
        "label": "Kotak Emerging Equity",
        "schemeCode": 120505,
        "score": 25.0,
-       "xirr": 0.1578,
-       "cagr": 0.1356,
-       "vsBench": -0.0115,
-       "sharpe": 0.5179,
-       "beta": 0.8347,
+       "xirr": 0.1583,
+       "cagr": 0.1372,
+       "vsBench": -0.011,
+       "sharpe": 0.5276,
+       "beta": 0.8353,
        "ter": 0.54,
        "maxdd": -0.1952,
        "beatMonths": 0.4667,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 8936,
+        "value": 8961,
         "cost": 111.5,
-        "yardValue": 8667
+        "yardValue": 8681
        }
       }
      ]
@@ -1778,20 +1778,20 @@
        "label": "Nippon India Small Cap",
        "schemeCode": 118778,
        "score": 77.0,
-       "xirr": 0.1564,
-       "cagr": 0.174,
-       "vsBench": 0.0447,
-       "sharpe": 0.6925,
-       "beta": 0.8505,
+       "xirr": 0.1557,
+       "cagr": 0.1721,
+       "vsBench": 0.0442,
+       "sharpe": 0.6824,
+       "beta": 0.8524,
        "ter": 0.68,
        "maxdd": -0.2421,
        "beatMonths": 0.5333,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 8904,
+        "value": 8903,
         "cost": 149.4,
-        "yardValue": 8454
+        "yardValue": 8429
        }
       },
       {
@@ -1799,20 +1799,20 @@
        "label": "Axis Small Cap",
        "schemeCode": 125354,
        "score": 74.0,
-       "xirr": 0.1578,
+       "xirr": 0.158,
        "cagr": 0.1547,
-       "vsBench": 0.0254,
-       "sharpe": 0.6471,
-       "beta": 0.7225,
+       "vsBench": 0.0268,
+       "sharpe": 0.647,
+       "beta": 0.7234,
        "ter": 0.69,
        "maxdd": -0.1943,
        "beatMonths": 0.5667,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 8936,
+        "value": 8955,
         "cost": 143.1,
-        "yardValue": 8454
+        "yardValue": 8429
        }
       },
       {
@@ -1820,41 +1820,41 @@
        "label": "Quant Small Cap",
        "schemeCode": 120828,
        "score": 62.0,
-       "xirr": 0.165,
-       "cagr": 0.1704,
-       "vsBench": 0.0411,
-       "sharpe": 0.6119,
-       "beta": 0.9209,
+       "xirr": 0.1607,
+       "cagr": 0.1706,
+       "vsBench": 0.0427,
+       "sharpe": 0.6131,
+       "beta": 0.9163,
        "ter": 0.94,
        "maxdd": -0.2517,
        "beatMonths": 0.65,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 9095,
-        "cost": 209.1,
-        "yardValue": 8454
+        "value": 9014,
+        "cost": 209.2,
+        "yardValue": 8429
        }
       },
       {
        "rank": 4,
-       "label": "SBI Small Cap",
-       "schemeCode": 125497,
-       "score": 32.0,
-       "xirr": 0.1191,
-       "cagr": 0.127,
-       "vsBench": -0.0024,
-       "sharpe": 0.4825,
-       "beta": 0.7255,
-       "ter": 0.81,
-       "maxdd": -0.2242,
-       "beatMonths": 0.45,
+       "label": "Kotak Small Cap",
+       "schemeCode": 120164,
+       "score": 33.0,
+       "xirr": 0.1192,
+       "cagr": 0.1161,
+       "vsBench": -0.0119,
+       "sharpe": 0.4036,
+       "beta": 0.7507,
+       "ter": 0.63,
+       "maxdd": -0.2467,
+       "beatMonths": 0.4167,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 8114,
-        "cost": 160.0,
-        "yardValue": 8454
+        "value": 8127,
+        "cost": 124.8,
+        "yardValue": 8429
        }
       },
       {
@@ -1862,41 +1862,41 @@
        "label": "HDFC Small Cap",
        "schemeCode": 130503,
        "score": 28.0,
-       "xirr": 0.1139,
-       "cagr": 0.1367,
-       "vsBench": 0.0074,
-       "sharpe": 0.4977,
-       "beta": 0.8192,
+       "xirr": 0.1131,
+       "cagr": 0.1359,
+       "vsBench": 0.008,
+       "sharpe": 0.4935,
+       "beta": 0.8223,
        "ter": 0.79,
        "maxdd": -0.2261,
        "beatMonths": 0.4667,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 8009,
+        "value": 8003,
         "cost": 166.5,
-        "yardValue": 8454
+        "yardValue": 8429
        }
       },
       {
        "rank": 6,
-       "label": "Kotak Small Cap",
-       "schemeCode": 120164,
-       "score": 27.0,
-       "xirr": 0.1155,
-       "cagr": 0.1134,
-       "vsBench": -0.016,
-       "sharpe": 0.3863,
-       "beta": 0.7498,
-       "ter": 0.63,
-       "maxdd": -0.2467,
-       "beatMonths": 0.4167,
+       "label": "SBI Small Cap",
+       "schemeCode": 125497,
+       "score": 26.0,
+       "xirr": 0.1192,
+       "cagr": 0.1282,
+       "vsBench": 0.0002,
+       "sharpe": 0.4905,
+       "beta": 0.7257,
+       "ter": 0.81,
+       "maxdd": -0.2242,
+       "beatMonths": 0.45,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 8041,
-        "cost": 124.7,
-        "yardValue": 8454
+        "value": 8125,
+        "cost": 160.0,
+        "yardValue": 8429
        }
       }
      ]
@@ -1911,41 +1911,41 @@
        "label": "SBI Gold FoF",
        "schemeCode": 119788,
        "score": 80.0,
-       "xirr": 0.2177,
-       "cagr": 0.2072,
-       "vsBench": 0.0023,
-       "sharpe": 0.7882,
-       "beta": 0.9951,
+       "xirr": 0.2076,
+       "cagr": 0.2,
+       "vsBench": 0.0018,
+       "sharpe": 0.7544,
+       "beta": 0.9953,
        "ter": 0.24,
        "maxdd": -0.3155,
-       "beatMonths": 0.5,
+       "beatMonths": 0.4833,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 10352,
+        "value": 10120,
         "cost": 59.0,
-        "yardValue": 10317
+        "yardValue": 10090
        }
       },
       {
        "rank": 2,
        "label": "Nippon India Gold Savings FoF",
        "schemeCode": 118663,
-       "score": 43.3,
-       "xirr": 0.2155,
-       "cagr": 0.2046,
-       "vsBench": -0.0003,
-       "sharpe": 0.7909,
-       "beta": 1.0294,
+       "score": 53.3,
+       "xirr": 0.2056,
+       "cagr": 0.1977,
+       "vsBench": -0.0005,
+       "sharpe": 0.7578,
+       "beta": 1.0292,
        "ter": 0.12,
        "maxdd": -0.3168,
        "beatMonths": 0.45,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 10297,
+        "value": 10072,
         "cost": 29.4,
-        "yardValue": 10317
+        "yardValue": 10090
        }
       },
       {
@@ -1953,41 +1953,41 @@
        "label": "Kotak Gold FoF",
        "schemeCode": 119781,
        "score": 40.0,
-       "xirr": 0.2164,
-       "cagr": 0.203,
-       "vsBench": -0.0019,
-       "sharpe": 0.7603,
+       "xirr": 0.2067,
+       "cagr": 0.1967,
+       "vsBench": -0.0015,
+       "sharpe": 0.731,
        "beta": 0.9975,
        "ter": 0.15,
        "maxdd": -0.3147,
-       "beatMonths": 0.45,
+       "beatMonths": 0.4667,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 10319,
+        "value": 10098,
         "cost": 36.7,
-        "yardValue": 10317
+        "yardValue": 10090
        }
       },
       {
        "rank": 4,
        "label": "Axis Gold FoF",
        "schemeCode": 120473,
-       "score": 36.7,
-       "xirr": 0.2156,
-       "cagr": 0.2049,
-       "vsBench": -0.0001,
-       "sharpe": 0.7149,
-       "beta": 0.978,
+       "score": 26.7,
+       "xirr": 0.2055,
+       "cagr": 0.1983,
+       "vsBench": 0.0001,
+       "sharpe": 0.6875,
+       "beta": 0.9781,
        "ter": 0.47,
        "maxdd": -0.3244,
-       "beatMonths": 0.5333,
+       "beatMonths": 0.5167,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 10299,
+        "value": 10070,
         "cost": 114.9,
-        "yardValue": 10317
+        "yardValue": 10090
        }
       }
      ]
@@ -1999,44 +1999,44 @@
      "ranked": [
       {
        "rank": 1,
-       "label": "Axis Corporate Bond",
-       "schemeCode": 141588,
-       "score": 82.5,
-       "xirr": 0.0691,
-       "cagr": 0.0671,
-       "vsBench": 0.0027,
-       "sharpe": 0.2118,
-       "beta": 0.9589,
-       "ter": 0.39,
-       "maxdd": -0.0091,
-       "beatMonths": 0.5333,
-       "months": 60,
-       "sip": {
-        "invested": 6000,
-        "value": 7155,
-        "cost": 67.7,
-        "yardValue": 7099
-       }
-      },
-      {
-       "rank": 2,
        "label": "ICICI Pru Corporate Bond",
        "schemeCode": 120692,
-       "score": 77.0,
-       "xirr": 0.0681,
-       "cagr": 0.0665,
-       "vsBench": 0.0022,
-       "sharpe": 0.2072,
-       "beta": 0.8821,
+       "score": 81.0,
+       "xirr": 0.0686,
+       "cagr": 0.0668,
+       "vsBench": 0.0023,
+       "sharpe": 0.2359,
+       "beta": 0.8825,
        "ter": 0.37,
        "maxdd": -0.0101,
        "beatMonths": 0.45,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 7137,
+        "value": 7151,
         "cost": 64.2,
-        "yardValue": 7099
+        "yardValue": 7111
+       }
+      },
+      {
+       "rank": 2,
+       "label": "Axis Corporate Bond",
+       "schemeCode": 141588,
+       "score": 78.5,
+       "xirr": 0.0694,
+       "cagr": 0.0673,
+       "vsBench": 0.0027,
+       "sharpe": 0.2293,
+       "beta": 0.9585,
+       "ter": 0.39,
+       "maxdd": -0.0091,
+       "beatMonths": 0.5333,
+       "months": 60,
+       "sip": {
+        "invested": 6000,
+        "value": 7166,
+        "cost": 67.7,
+        "yardValue": 7111
        }
       },
       {
@@ -2044,20 +2044,20 @@
        "label": "HDFC Short Term Debt",
        "schemeCode": 119016,
        "score": 56.5,
-       "xirr": 0.0674,
-       "cagr": 0.0649,
-       "vsBench": 0.0006,
-       "sharpe": 0.0505,
-       "beta": 0.8613,
+       "xirr": 0.0676,
+       "cagr": 0.065,
+       "vsBench": 0.0005,
+       "sharpe": 0.0627,
+       "beta": 0.8611,
        "ter": 0.39,
        "maxdd": -0.0095,
        "beatMonths": 0.45,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 7124,
+        "value": 7133,
         "cost": 67.5,
-        "yardValue": 7099
+        "yardValue": 7111
        }
       },
       {
@@ -2065,20 +2065,20 @@
        "label": "Kotak Corporate Bond",
        "schemeCode": 133791,
        "score": 46.0,
-       "xirr": 0.066,
-       "cagr": 0.0639,
-       "vsBench": -0.0004,
-       "sharpe": -0.0408,
-       "beta": 0.9869,
+       "xirr": 0.0663,
+       "cagr": 0.0641,
+       "vsBench": -0.0005,
+       "sharpe": -0.0265,
+       "beta": 0.9866,
        "ter": 0.36,
        "maxdd": -0.0103,
        "beatMonths": 0.4167,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 7099,
+        "value": 7109,
         "cost": 62.2,
-        "yardValue": 7099
+        "yardValue": 7111
        }
       },
       {
@@ -2086,20 +2086,20 @@
        "label": "Aditya Birla SL Corporate Bond",
        "schemeCode": 119533,
        "score": 32.0,
-       "xirr": 0.0631,
-       "cagr": 0.0627,
+       "xirr": 0.0635,
+       "cagr": 0.0629,
        "vsBench": -0.0016,
-       "sharpe": -0.1301,
-       "beta": 1.1218,
+       "sharpe": -0.1125,
+       "beta": 1.1221,
        "ter": 0.34,
        "maxdd": -0.0126,
        "beatMonths": 0.5,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 7048,
+        "value": 7060,
         "cost": 58.7,
-        "yardValue": 7099
+        "yardValue": 7111
        }
       },
       {
@@ -2107,20 +2107,20 @@
        "label": "HDFC Corporate Bond",
        "schemeCode": 118987,
        "score": 6.0,
-       "xirr": 0.0623,
-       "cagr": 0.0609,
-       "vsBench": -0.0034,
-       "sharpe": -0.2643,
-       "beta": 1.1891,
+       "xirr": 0.0627,
+       "cagr": 0.0611,
+       "vsBench": -0.0035,
+       "sharpe": -0.2521,
+       "beta": 1.1892,
        "ter": 0.38,
        "maxdd": -0.0154,
        "beatMonths": 0.45,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 7033,
+        "value": 7044,
         "cost": 65.6,
-        "yardValue": 7099
+        "yardValue": 7111
        }
       }
      ]
