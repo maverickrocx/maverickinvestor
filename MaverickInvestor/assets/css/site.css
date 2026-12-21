@@ -323,7 +323,7 @@ mi-nav, mi-footer { display: contents; }
 .email-popup-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r); padding: var(--s6) var(--s6); text-align: center; max-width: 360px; width: 90%; box-shadow: var(--shadow-lift); }
 .email-popup-card .ep-label { font: 500 11px/1 var(--mono); color: var(--ink-muted); text-transform: uppercase; letter-spacing: .12em; margin-bottom: .6rem; }
 .email-popup-card .ep-addr { font: 600 16px/1.3 var(--mono); color: var(--ink); margin-bottom: var(--s5); }
-.email-popup-card .ep-btns { display: flex; gap: .75rem; justify-content: center; }
+.email-popup-card .ep-btns { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; }
 .email-popup-card .ep-ok { color: var(--pos); font-size: 13px; margin-top: .75rem; opacity: 0; transition: opacity .2s; height: 1em; }
 
 /* Toast */

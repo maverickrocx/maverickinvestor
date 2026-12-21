@@ -79,7 +79,7 @@
         ]) +
         col('Learn', [
           ['learn.html#mf', 'Mutual Fund Basics'], ['learn.html#ins', 'Insurance Basics'], ['learn.html#nps', 'NPS Guide'],
-          ['about.html', 'About Us'], ['#', 'Contact', ' data-contact']
+          ['about.html', 'About Us'], ['mailto:' + EMAIL, 'Contact', ' data-contact']
         ]) +
       '</div>' +
       '<div class="footer-legal">' +
@@ -92,7 +92,8 @@
         '<p class="ep-label">Get in touch</p>' +
         '<p class="ep-addr">' + EMAIL + '</p>' +
         '<div class="ep-btns">' +
-          '<button type="button" class="btn btn-primary" data-ep-copy>Copy</button>' +
+          '<a class="btn btn-primary" href="mailto:' + EMAIL + '" data-ep-mail>Send email</a>' +
+          '<button type="button" class="btn btn-secondary" data-ep-copy>Copy</button>' +
           '<button type="button" class="btn btn-secondary" data-ep-close>Close</button>' +
         '</div>' +
         '<p class="ep-ok" id="copy-confirm">Copied to clipboard!</p>' +
@@ -127,6 +128,7 @@
     });
     pop.addEventListener('click', function (e) { if (e.target === pop) hide(); });
     pop.querySelector('[data-ep-close]').addEventListener('click', hide);
+    pop.querySelector('[data-ep-mail]').addEventListener('click', hide);
     pop.querySelector('[data-ep-copy]').addEventListener('click', function () {
       if (!navigator.clipboard) return;
       navigator.clipboard.writeText(EMAIL).then(function () {
