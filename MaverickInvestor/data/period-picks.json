@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-25",
+ "asOf": "2026-12-26",
  "weights": {
   "xirr": 0.3,
   "vsBench": 0.25,
@@ -218,7 +218,7 @@
        "rank": 5,
        "label": "Kotak Flexicap",
        "schemeCode": 120166,
-       "score": 35.8,
+       "score": 40.8,
        "xirr": 0.0871,
        "cagr": 0.0202,
        "vsBench": 0.0225,
@@ -239,19 +239,19 @@
        "rank": 6,
        "label": "Parag Parikh Flexi Cap",
        "schemeCode": 122639,
-       "score": 34.2,
-       "xirr": 0.0963,
-       "cagr": 0.0103,
-       "vsBench": 0.0127,
-       "sharpe": -0.4913,
-       "beta": 0.6158,
+       "score": 29.2,
+       "xirr": 0.0831,
+       "cagr": 0.0031,
+       "vsBench": 0.0055,
+       "sharpe": -0.5637,
+       "beta": 0.6215,
        "ter": 0.68,
        "maxdd": -0.1058,
        "beatMonths": 0.5,
        "months": 12,
        "sip": {
         "invested": 1200,
-        "value": 1268,
+        "value": 1259,
         "cost": 4.4,
         "yardValue": 1250
        }
@@ -857,9 +857,9 @@
        "score": 92.0,
        "xirr": 0.113,
        "cagr": 0.1456,
-       "vsBench": 0.0345,
+       "vsBench": 0.035,
        "sharpe": 0.6669,
-       "beta": 0.964,
+       "beta": 0.9636,
        "ter": 0.74,
        "maxdd": -0.1332,
        "beatMonths": 0.6111,
@@ -868,40 +868,19 @@
         "invested": 3600,
         "value": 4292,
         "cost": 45.7,
-        "yardValue": 4101
+        "yardValue": 4096
        }
       },
       {
        "rank": 2,
-       "label": "Parag Parikh Flexi Cap",
-       "schemeCode": 122639,
-       "score": 67.0,
-       "xirr": 0.0728,
-       "cagr": 0.1134,
-       "vsBench": 0.0023,
-       "sharpe": 0.4994,
-       "beta": 0.7168,
-       "ter": 0.68,
-       "maxdd": -0.1098,
-       "beatMonths": 0.4722,
-       "months": 36,
-       "sip": {
-        "invested": 3600,
-        "value": 4035,
-        "cost": 41.1,
-        "yardValue": 4101
-       }
-      },
-      {
-       "rank": 3,
        "label": "Aditya Birla SL Flexi Cap",
        "schemeCode": 120564,
        "score": 67.0,
        "xirr": 0.1051,
        "cagr": 0.1303,
-       "vsBench": 0.0192,
+       "vsBench": 0.0196,
        "sharpe": 0.5162,
-       "beta": 1.046,
+       "beta": 1.0456,
        "ter": 0.89,
        "maxdd": -0.1702,
        "beatMonths": 0.5278,
@@ -910,19 +889,40 @@
         "invested": 3600,
         "value": 4240,
         "cost": 54.9,
-        "yardValue": 4101
+        "yardValue": 4096
+       }
+      },
+      {
+       "rank": 3,
+       "label": "Parag Parikh Flexi Cap",
+       "schemeCode": 122639,
+       "score": 55.0,
+       "xirr": 0.0681,
+       "cagr": 0.1106,
+       "vsBench": -0.0,
+       "sharpe": 0.4736,
+       "beta": 0.7192,
+       "ter": 0.68,
+       "maxdd": -0.1098,
+       "beatMonths": 0.4444,
+       "months": 36,
+       "sip": {
+        "invested": 3600,
+        "value": 4007,
+        "cost": 41.1,
+        "yardValue": 4096
        }
       },
       {
        "rank": 4,
        "label": "Kotak Flexicap",
        "schemeCode": 120166,
-       "score": 41.0,
+       "score": 47.0,
        "xirr": 0.069,
        "cagr": 0.103,
-       "vsBench": -0.0081,
+       "vsBench": -0.0077,
        "sharpe": 0.3141,
-       "beta": 1.0923,
+       "beta": 1.0918,
        "ter": 0.66,
        "maxdd": -0.163,
        "beatMonths": 0.4444,
@@ -931,19 +931,19 @@
         "invested": 3600,
         "value": 4013,
         "cost": 39.5,
-        "yardValue": 4101
+        "yardValue": 4096
        }
       },
       {
        "rank": 5,
        "label": "UTI Flexi Cap",
        "schemeCode": 120662,
-       "score": 18.0,
+       "score": 24.0,
        "xirr": 0.0706,
        "cagr": 0.0784,
-       "vsBench": -0.0328,
+       "vsBench": -0.0323,
        "sharpe": 0.1586,
-       "beta": 1.0386,
+       "beta": 1.0381,
        "ter": 1.17,
        "maxdd": -0.2008,
        "beatMonths": 0.4167,
@@ -952,7 +952,7 @@
         "invested": 3600,
         "value": 4022,
         "cost": 68.5,
-        "yardValue": 4101
+        "yardValue": 4096
        }
       },
       {
@@ -962,9 +962,9 @@
        "score": 15.0,
        "xirr": 0.0677,
        "cagr": 0.0961,
-       "vsBench": -0.0151,
+       "vsBench": -0.0146,
        "sharpe": 0.2727,
-       "beta": 1.1422,
+       "beta": 1.1417,
        "ter": 0.86,
        "maxdd": -0.176,
        "beatMonths": 0.3889,
@@ -973,7 +973,7 @@
         "invested": 3600,
         "value": 4004,
         "cost": 51.0,
-        "yardValue": 4101
+        "yardValue": 4096
        }
       }
      ]
@@ -1556,9 +1556,9 @@
        "score": 92.0,
        "xirr": 0.1668,
        "cagr": 0.1886,
-       "vsBench": 0.0648,
+       "vsBench": 0.0651,
        "sharpe": 0.9494,
-       "beta": 0.964,
+       "beta": 0.9638,
        "ter": 0.74,
        "maxdd": -0.1332,
        "beatMonths": 0.6167,
@@ -1567,28 +1567,28 @@
         "invested": 6000,
         "value": 9189,
         "cost": 160.0,
-        "yardValue": 8292
+        "yardValue": 8282
        }
       },
       {
        "rank": 2,
        "label": "Parag Parikh Flexi Cap",
        "schemeCode": 122639,
-       "score": 71.0,
-       "xirr": 0.1285,
-       "cagr": 0.1251,
-       "vsBench": 0.0014,
-       "sharpe": 0.5516,
-       "beta": 0.7811,
+       "score": 66.0,
+       "xirr": 0.1256,
+       "cagr": 0.1234,
+       "vsBench": -0.0,
+       "sharpe": 0.5378,
+       "beta": 0.7825,
        "ter": 0.68,
        "maxdd": -0.1749,
-       "beatMonths": 0.4667,
+       "beatMonths": 0.45,
        "months": 60,
        "sip": {
         "invested": 6000,
-        "value": 8342,
+        "value": 8283,
         "cost": 139.3,
-        "yardValue": 8292
+        "yardValue": 8282
        }
       },
       {
@@ -1598,9 +1598,9 @@
        "score": 63.0,
        "xirr": 0.1397,
        "cagr": 0.1307,
-       "vsBench": 0.007,
+       "vsBench": 0.0073,
        "sharpe": 0.5155,
-       "beta": 1.0414,
+       "beta": 1.0412,
        "ter": 0.89,
        "maxdd": -0.1946,
        "beatMonths": 0.4667,
@@ -1609,19 +1609,19 @@
         "invested": 6000,
         "value": 8584,
         "cost": 179.2,
-        "yardValue": 8292
+        "yardValue": 8282
        }
       },
       {
        "rank": 4,
        "label": "Kotak Flexicap",
        "schemeCode": 120166,
-       "score": 41.0,
+       "score": 46.0,
        "xirr": 0.1152,
        "cagr": 0.1238,
-       "vsBench": 0.0001,
+       "vsBench": 0.0003,
        "sharpe": 0.4494,
-       "beta": 1.0693,
+       "beta": 1.069,
        "ter": 0.66,
        "maxdd": -0.1777,
        "beatMonths": 0.4167,
@@ -1630,7 +1630,7 @@
         "invested": 6000,
         "value": 8069,
         "cost": 130.6,
-        "yardValue": 8292
+        "yardValue": 8282
        }
       },
       {
@@ -1640,9 +1640,9 @@
        "score": 27.0,
        "xirr": 0.116,
        "cagr": 0.1128,
-       "vsBench": -0.0109,
+       "vsBench": -0.0107,
        "sharpe": 0.3848,
-       "beta": 1.106,
+       "beta": 1.1057,
        "ter": 0.86,
        "maxdd": -0.2158,
        "beatMonths": 0.3667,
@@ -1651,7 +1651,7 @@
         "invested": 6000,
         "value": 8085,
         "cost": 170.4,
-        "yardValue": 8292
+        "yardValue": 8282
        }
       },
       {
@@ -1661,9 +1661,9 @@
        "score": 6.0,
        "xirr": 0.0856,
        "cagr": 0.0615,
-       "vsBench": -0.0623,
+       "vsBench": -0.062,
        "sharpe": 0.038,
-       "beta": 1.0382,
+       "beta": 1.0379,
        "ter": 1.17,
        "maxdd": -0.2479,
        "beatMonths": 0.35,
@@ -1672,7 +1672,7 @@
         "invested": 6000,
         "value": 7483,
         "cost": 208.1,
-        "yardValue": 8292
+        "yardValue": 8282
        }
       }
      ]

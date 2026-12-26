@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-25",
+ "asOf": "2026-12-26",
  "ppfRate": 0.071,
  "categories": {
   "largeCap": {
@@ -198,19 +198,19 @@
     "122639": {
      "label": "Parag Parikh Flexi Cap",
      "metrics": {
-      "cagr3": 0.1144,
-      "cagr5": 0.1247,
-      "cagr7": 0.1952,
-      "sortino": 1.3346,
-      "sharpe": 0.9534,
+      "cagr3": 0.1117,
+      "cagr5": 0.1235,
+      "cagr7": 0.1935,
+      "sortino": 1.3275,
+      "sharpe": 0.9485,
       "maxdd": -0.312,
       "vol": 0.1187,
-      "alpha": 0.018,
-      "beta": 0.6017,
+      "alpha": 0.0152,
+      "beta": 0.605,
       "upcap": 66.0015,
-      "dncap": 44.7379,
-      "ir": 0.449,
-      "consistency": 0.1508,
+      "dncap": 46.1806,
+      "ir": 0.4132,
+      "consistency": 0.1509,
       "ter": 0.68,
       "aum": 75300,
       "beatPPF5": 0.9904,
