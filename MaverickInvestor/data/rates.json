@@ -15,7 +15,7 @@
     { "scheme": "Post Office Time Deposit — 5 yr", "rate": 7.5, "compounding": "Quarterly" }
   ],
   "epf": { "rate": 8.25, "fy": "FY 2025-26", "source": "EPFO / Ministry of Labour & Employment" },
-  "repoRate": { "rate": 5.25, "asOf": "2026-08-05", "source": "RBI Monetary Policy Committee" },
+  "repoRate": { "rate": 6.0, "asOf": "2026-12-04", "source": "RBI Monetary Policy Committee" },
   "sources": [
     "Department of Economic Affairs, Ministry of Finance (small savings schemes, notified quarterly)",
     "EPFO (EPF rate, notified annually)",

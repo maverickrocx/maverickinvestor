@@ -255,7 +255,7 @@
     fetch('data/rates.json').then(r => r.json()).then(d => {
       document.getElementById('rateEpf').textContent = d.epf.rate + '%';
       document.getElementById('rateEpfSub').textContent = d.epf.fy;
-      document.getElementById('rateRepo').textContent = d.repoRate.rate + '%';
+      document.getElementById('rateRepo').textContent = Number(d.repoRate.rate).toFixed(2) + '%';
       document.getElementById('rateRepoSub').textContent = 'as of ' + d.repoRate.asOf;
       document.getElementById('rateQuarter').textContent = '· ' + d.quarter;
       document.getElementById('ratesTableBody').innerHTML = d.smallSavings.map(s =>
