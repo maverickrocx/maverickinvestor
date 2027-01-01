@@ -1,34 +1,16 @@
 {
- "month": "2026-12",
+ "month": "2027-01",
  "period": 3,
- "since": "2026-11-03",
- "asOf": "2026-12-01",
- "generated": "2026-12-01",
+ "since": "2026-12-01",
+ "asOf": "2027-01-01",
+ "generated": "2027-01-01",
  "changes": [
   {
    "category": "largeCap",
    "name": "Large Cap",
    "top": "Nippon India Large Cap",
-   "topWas": "Axis Large Cap",
-   "moves": [
-    {
-     "label": "Nippon India Large Cap",
-     "rank": 1,
-     "was": 2,
-     "why": [
-      "SIP return rose (1.9% \u2192 8.9%)",
-      "more return for the risk taken (0.40 \u2192 0.55)"
-     ]
-    },
-    {
-     "label": "Axis Large Cap",
-     "rank": 2,
-     "was": 1,
-     "why": [
-      "costs went up (0.52% \u2192 0.88%)"
-     ]
-    }
-   ]
+   "topWas": "Nippon India Large Cap",
+   "moves": []
   },
   {
    "category": "flexiCap",
@@ -37,12 +19,11 @@
    "topWas": "HDFC Flexi Cap",
    "moves": [
     {
-     "label": "Kotak Flexicap",
+     "label": "Parag Parikh Flexi Cap",
      "rank": 3,
      "was": 4,
      "why": [
-      "SIP return rose (2.9% \u2192 9.0%)",
-      "more return for the risk taken (0.42 \u2192 0.52)"
+      "lead over its yardstick grew (-1.1 pts \u2192 -0.0 pts)"
      ]
     }
    ]
@@ -51,24 +32,14 @@
    "category": "midCap",
    "name": "Mid Cap",
    "top": "Kotak Emerging Equity",
-   "topWas": "Edelweiss Mid Cap",
+   "topWas": "Kotak Emerging Equity",
    "moves": [
     {
-     "label": "Kotak Emerging Equity",
-     "rank": 1,
-     "was": 2,
+     "label": "HDFC Mid-Cap Opportunities",
+     "rank": 3,
+     "was": 4,
      "why": [
-      "SIP return rose (8.2% \u2192 12.5%)",
-      "more return for the risk taken (0.66 \u2192 0.69)"
-     ]
-    },
-    {
-     "label": "Edelweiss Mid Cap",
-     "rank": 2,
-     "was": 1,
-     "why": [
-      "costs went up (0.38% \u2192 0.71%)",
-      "less return for the risk taken (0.76 \u2192 0.74)"
+      "lead over its yardstick grew (+2.3 pts \u2192 +2.8 pts)"
      ]
     }
    ]
@@ -77,49 +48,29 @@
    "category": "smallCap",
    "name": "Small Cap",
    "top": "Axis Small Cap",
-   "topWas": "Quant Small Cap",
-   "moves": [
-    {
-     "label": "Axis Small Cap",
-     "rank": 1,
-     "was": 2,
-     "why": [
-      "SIP return rose (6.6% \u2192 11.3%)",
-      "lead over its yardstick grew (+1.4 pts \u2192 +3.1 pts)"
-     ]
-    },
-    {
-     "label": "Quant Small Cap",
-     "rank": 2,
-     "was": 1,
-     "why": [
-      "costs went up (0.64% \u2192 0.94%)",
-      "less return for the risk taken (0.59 \u2192 0.46)"
-     ]
-    }
-   ]
+   "topWas": "Axis Small Cap",
+   "moves": []
   },
   {
    "category": "gold",
    "name": "Gold",
-   "top": "SBI Gold FoF",
-   "topWas": "Kotak Gold FoF",
+   "top": "Kotak Gold FoF",
+   "topWas": "SBI Gold FoF",
    "moves": [
     {
-     "label": "SBI Gold FoF",
+     "label": "Kotak Gold FoF",
      "rank": 1,
      "was": 2,
      "why": [
-      "costs came down (0.42% \u2192 0.24%)"
+      "lead over its yardstick grew (+0.1 pts \u2192 +0.1 pts)"
      ]
     },
     {
-     "label": "Kotak Gold FoF",
+     "label": "SBI Gold FoF",
      "rank": 2,
      "was": 1,
      "why": [
-      "SIP return slipped (26.7% \u2192 18.9%)",
-      "less return for the risk taken (1.02 \u2192 0.82)"
+      "SIP return slipped (18.9% \u2192 17.9%)"
      ]
     }
    ]
@@ -132,11 +83,19 @@
    "moves": [
     {
      "label": "ICICI Pru Corporate Bond",
-     "rank": 3,
-     "was": 4,
+     "rank": 2,
+     "was": 3,
      "why": [
-      "costs came down (0.38% \u2192 0.37%)",
-      "SIP return rose (6.2% \u2192 6.3%)"
+      "its own numbers barely moved; its rivals' moved more"
+     ]
+    },
+    {
+     "label": "HDFC Short Term Debt",
+     "rank": 3,
+     "was": 2,
+     "why": [
+      "less return for the risk taken (0.81 \u2192 0.64)",
+      "SIP return slipped (6.3% \u2192 6.1%)"
      ]
     }
    ]
